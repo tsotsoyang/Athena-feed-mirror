@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-11-29T09:54:47.781701+00:00",
-  "next_refresh_at": "2026-11-29T10:24:47.781701+00:00",
+  "fetched_at": "2026-11-29T18:32:30.016981+00:00",
+  "next_refresh_at": "2026-11-29T19:02:30.016981+00:00",
   "entries": [
     {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
