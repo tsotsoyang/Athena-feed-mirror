@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-11-29T18:32:23.282728+00:00",
-  "next_refresh_at": "2026-11-29T19:02:23.282728+00:00",
+  "fetched_at": "2026-11-30T01:07:38.495435+00:00",
+  "next_refresh_at": "2026-11-30T01:37:38.495435+00:00",
   "entries": [
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
