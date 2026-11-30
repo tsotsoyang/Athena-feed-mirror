@@ -2,8 +2,8 @@
   "source": "xai-news",
   "name": "xAI News",
   "feed_url": "https://x-ai.translate.goog/news?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=en",
-  "fetched_at": "2026-11-30T01:07:45.825772+00:00",
-  "next_refresh_at": "2026-11-30T01:37:45.825772+00:00",
+  "fetched_at": "2026-11-30T10:18:17.954742+00:00",
+  "next_refresh_at": "2026-11-30T10:48:17.954742+00:00",
   "entries": [
     {
       "title": "Introducing Grok Bot 1.0 | SpaceXSI",

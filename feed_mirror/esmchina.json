@@ -2,9 +2,58 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-11-30T01:07:54.271518+00:00",
-  "next_refresh_at": "2026-11-30T01:37:54.271518+00:00",
+  "fetched_at": "2026-11-30T10:18:25.742128+00:00",
+  "next_refresh_at": "2026-11-30T10:48:25.742128+00:00",
   "entries": [
+    {
+      "title": "特朗普高调“剧透”，英伟达神秘芯片将让Blackwell过时",
+      "url": "https://www.esmchina.com/news/14874.html",
+      "published_at": null,
+      "summary": "特朗普日前在抵达华盛顿特区时向媒体透露，英伟达即将推出两款性能远超当前Blackwell架构的全新芯片。",
+      "author": null
+    },
+    {
+      "title": "1.2万人调研，个人AI的真正入口，不是手机",
+      "url": "https://www.esmchina.com/news/14873.html",
+      "published_at": null,
+      "summary": "高通近期针对全球六大市场1.2万名可穿戴设备用户及潜在消费者的调研显示，市场已准备好迎接这种更深层的人机关系，而智能可穿戴设备正是承载这一愿景的核心载体。",
+      "author": null
+    },
+    {
+      "title": "三星设独立机器人团队推进晶圆厂无人化，2027年技术评估，2028年晶圆厂部署",
+      "url": "https://www.esmchina.com/news/14872.html",
+      "published_at": null,
+      "summary": "三星要让机器人进晶圆厂“打工”了",
+      "author": null
+    },
+    {
+      "title": "2026医疗供应链25强出炉，AI与韧性重塑美国市场格局",
+      "url": "https://www.esmchina.com/news/14870.html",
+      "published_at": null,
+      "summary": "临床协作、供应链韧性与AI数字化构成三大主线。",
+      "author": null
+    },
+    {
+      "title": "电容式感应液位检测方案：覆盖水箱关键液位与管道有无水",
+      "url": "https://www.esmchina.com/news/14871.html",
+      "published_at": null,
+      "summary": "本文的液位检测方案来自AS9078 系列电容检测芯片配合官方模组，该产品线支持 3~5mm 隔空检测与 -40℃~105℃ 宽温，面向家电、工业设备与智能家居的水箱及管路液位检测。",
+      "author": null
+    },
+    {
+      "title": "DDR4竟然比DDR5贵了四成？",
+      "url": "https://www.esmchina.com/news/14861.html",
+      "published_at": null,
+      "summary": "老一代内存比新一代还贵？这是怎么回事？",
+      "author": null
+    },
+    {
+      "title": "Microchip大动作！数据中心业务独立，18个月内IPO",
+      "url": "https://www.esmchina.com/news/14869.html",
+      "published_at": null,
+      "summary": "Microchip宣布拟将旗下表现亮眼的数据中心解决方案业务（DCS）剥离，成立名为PMC Solutions Inc.（简称PMCS）的独立实体，并为其铺设独立上市之路。",
+      "author": null
+    },
     {
       "title": "奕成科技150亿加码成都，聚焦CoPoS与CPO",
       "url": "https://www.esmchina.com/news/14868.html",
@@ -129,55 +178,6 @@
       "url": "https://www.esmchina.com/news/14850.html",
       "published_at": null,
       "summary": "在美国对华算力管制从“限制买芯片”升级为“封堵租算力”的背景下，东方算芯以“软件定义近存计算”为原创路线，写出AI算力自主可控的范式切换样本。",
-      "author": null
-    },
-    {
-      "title": "小米三季报：“最难一季”守住千亿营收，汽车与AI继续烧钱换未来",
-      "url": "https://www.esmchina.com/news/14849.html",
-      "published_at": null,
-      "summary": "小米集团总裁卢伟冰在电话会上直言，这是他从业以来感觉最难的一个季度。",
-      "author": null
-    },
-    {
-      "title": "高盛预警2028年DRAM、NAND价格下跌约20%",
-      "url": "https://www.esmchina.com/news/14848.html",
-      "published_at": null,
-      "summary": "高盛近日发布全球存储芯片行业深度研报，指出在经历2027年的极端短缺后，2028年将走向供需再平衡。传统DRAM、NAND、HBM同规格产品价格面临约20%的下行压力。",
-      "author": null
-    },
-    {
-      "title": "黄仁勋复职后：全员会道歉、拒绝接班人计划、否认特朗普“救场”",
-      "url": "https://www.esmchina.com/news/14847.html",
-      "published_at": null,
-      "summary": "“谢谢大家给我第二次机会，第二次担任CEO会做得更好。”",
-      "author": null
-    },
-    {
-      "title": "大众汽车裁员10万人重组推进：三季度亏59亿欧元创十年最差，工会威胁明年1月罢工",
-      "url": "https://www.esmchina.com/news/14846.html",
-      "published_at": null,
-      "summary": "大众汽车要裁掉10万人？",
-      "author": null
-    },
-    {
-      "title": "“台湾偷走了美国芯片产业”，特朗普威胁加征200%关税",
-      "url": "https://www.esmchina.com/news/14845.html",
-      "published_at": null,
-      "summary": "当地时间11月23日，美国总统特朗普在接受CNBC《Squawk on the Street》专访时，指责台湾“偷走”了美国的芯片产业，称“两年后，他们将为芯片支付200%的关税。”",
-      "author": null
-    },
-    {
-      "title": "2026年前三季31家分销商净利已达2025年TOP50的两倍【附表】",
-      "url": "https://www.esmchina.com/news/14838.html",
-      "published_at": null,
-      "summary": "在《国际电子商情》统计的31家上市分销商中，2026年前三季度的营收、归母净利润（以下简称净利润）同比（YoY）维持正增长的分别有31、29家；2026年前三季营收YoY最高达到303.14%，净利润Y",
-      "author": null
-    },
-    {
-      "title": "【有奖小测验】RIGOL 普源 MHO4000 高分辨率示波器答题活动",
-      "url": "https://www.eet-china.com/iqs/RIGOL_20261123.html?source=popup",
-      "published_at": null,
-      "summary": "仅 5 道题，2 分钟完成，答对可抽 RIGOL 定制螺丝刀套装。",
       "author": null
     }
   ],
