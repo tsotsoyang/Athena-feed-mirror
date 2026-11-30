@@ -2,9 +2,16 @@
   "source": "mistral-news",
   "name": "Mistral AI News",
   "feed_url": "https://mistral.ai/rss.xml",
-  "fetched_at": "2026-11-30T10:18:11.612966+00:00",
-  "next_refresh_at": "2026-11-30T10:48:11.612966+00:00",
+  "fetched_at": "2026-11-30T23:32:29.621313+00:00",
+  "next_refresh_at": "2026-12-01T00:02:29.621313+00:00",
   "entries": [
+    {
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "published_at": "2026-11-30T12:00:18+00:00",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "author": null
+    },
     {
       "title": "Le Chonk brings the brains. Studio puts it to work.",
       "url": "https://mistral.ai/news/build-with-studio/",
@@ -171,13 +178,6 @@
       "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral/",
       "published_at": "2026-05-27T12:00:55+00:00",
       "summary": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
-      "author": null
-    },
-    {
-      "title": "Physics AI research that’s shaping the industry.",
-      "url": "https://mistral.ai/news/physics-ai-research/",
-      "published_at": "2026-05-27T12:00:05+00:00",
-      "summary": "Published breakthroughs pushing the state of the art.",
       "author": null
     }
   ],
