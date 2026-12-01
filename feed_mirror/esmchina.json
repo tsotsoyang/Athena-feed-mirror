@@ -2,9 +2,51 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-11-30T23:32:45.646278+00:00",
-  "next_refresh_at": "2026-12-01T00:02:45.646278+00:00",
+  "fetched_at": "2026-12-01T14:39:06.235085+00:00",
+  "next_refresh_at": "2026-12-01T15:09:06.235085+00:00",
   "entries": [
+    {
+      "title": "华邦电与欧日美客户敲定车用DRAM长约，今年销售额超200亿新台币",
+      "url": "https://www.esmchina.com/news/14879.html",
+      "published_at": null,
+      "summary": "华邦电与欧日美客户敲定车用DRAM长约",
+      "author": null
+    },
+    {
+      "title": "强制使用Fleet Intelligence，英伟达国家安全与出口管制合规再升级",
+      "url": "https://www.esmchina.com/news/14878.html",
+      "published_at": null,
+      "summary": "当地时间11月30日，全球人工智能芯片巨头英伟达（NVIDIA）发布重磅公告，宣布全面扩大其国家安全和出口管制合规计划。",
+      "author": null
+    },
+    {
+      "title": "断供东南亚四国、以色列扩至20万颗：英伟达AI芯片流向按新规重划",
+      "url": "https://www.esmchina.com/news/14877.html",
+      "published_at": null,
+      "summary": "一收一放之间，英伟达的AI芯片正在按新的监管边界重新分配流向。",
+      "author": null
+    },
+    {
+      "title": "中国商务部：部分高性能腿式机器人纳入出口管制",
+      "url": "https://www.esmchina.com/news/14876.html",
+      "published_at": null,
+      "summary": "中国商务部与海关总署近日联合发布2026年第63号公告，宣布对部分腿式机器人及相关物项实施出口管制。新规将于今年12月29日正式生效。",
+      "author": null
+    },
+    {
+      "title": "村田要“砍代理”？力源信息：不属实，合作仍在",
+      "url": "https://www.esmchina.com/news/14875.html",
+      "published_at": null,
+      "summary": "村田多年来一直是力源信息代理的第一大产品线。",
+      "author": null
+    },
+    {
+      "title": "现在AI服务器“第三大”成本项，是几分钱的电容？",
+      "url": "https://www.esmchina.com/news/14860.html",
+      "published_at": null,
+      "summary": "一个机架用掉几十万颗电容，一颗不到一分钱。高盛说它已是AI服务器第三大成本项，而交期排到了一年后。",
+      "author": null
+    },
     {
       "title": "特朗普高调“剧透”，英伟达神秘芯片将让Blackwell过时",
       "url": "https://www.esmchina.com/news/14874.html",
@@ -136,48 +178,6 @@
       "url": "https://www.esmchina.com/news/14855.html",
       "published_at": null,
       "summary": "AI芯片造出来了，为什么还是不够卖？",
-      "author": null
-    },
-    {
-      "title": "荷兰外长表态，努力阻止美国《MATCH法案》获得通过",
-      "url": "https://www.esmchina.com/news/14854.html",
-      "published_at": null,
-      "summary": "正在北京访问的荷兰外交大臣汤姆·贝伦德森表示，荷兰正努力阻止美国通过一项可能进一步限制荷兰芯片设备制造商阿斯麦（ASML）在华业务的法案。",
-      "author": null
-    },
-    {
-      "title": "京东方拟整体收购维信诺？上市公司公告仅确认筹划定增",
-      "url": "https://www.esmchina.com/news/14853.html",
-      "published_at": null,
-      "summary": "11月26日，维信诺发布《关于媒体报道的说明公告》，回应“有投资人拟收购公司股权”的相关报道。",
-      "author": null
-    },
-    {
-      "title": "从“事后记录”到“提前预警”：充电宝主动安全与防丢功能的两条实现路径",
-      "url": "https://www.esmchina.com/news/14852.html",
-      "published_at": null,
-      "summary": "本文讨论两个方向：用压力信号做电池膨胀的早期预警，以及把防丢能力接入 Find My 网络。",
-      "author": null
-    },
-    {
-      "title": "千亿封装，一场新的卡位战",
-      "url": "https://www.esmchina.com/news/14788.html",
-      "published_at": null,
-      "summary": "半导体产业提升性能的重心，正从单一的前道制程演进，转向以先进封装为核心的系统级异构集成。一场由AI需求引爆的全球竞赛已全面展开。",
-      "author": null
-    },
-    {
-      "title": "佳能时隔24年更新ArF干式光刻机，满足成熟制程与特色工艺需求",
-      "url": "https://www.esmchina.com/news/14851.html",
-      "published_at": null,
-      "summary": "佳能把压箱底24年的ArF干式光刻机，又拿出来了",
-      "author": null
-    },
-    {
-      "title": "从芯片思维到系统思维，中国算力的换道时刻",
-      "url": "https://www.esmchina.com/news/14850.html",
-      "published_at": null,
-      "summary": "在美国对华算力管制从“限制买芯片”升级为“封堵租算力”的背景下，东方算芯以“软件定义近存计算”为原创路线，写出AI算力自主可控的范式切换样本。",
       "author": null
     }
   ],
