@@ -2,9 +2,44 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-01T14:39:06.235085+00:00",
-  "next_refresh_at": "2026-12-01T15:09:06.235085+00:00",
+  "fetched_at": "2026-12-02T12:53:57.932057+00:00",
+  "next_refresh_at": "2026-12-02T13:23:57.932057+00:00",
   "entries": [
+    {
+      "title": "迈向2.6万亿美元的半导体市场：你的订单，真的靠谱吗？",
+      "url": "https://www.esmchina.com/news/14881.html",
+      "published_at": null,
+      "summary": "从需求感知到韧性设计：如何识别真实需求、布局供应网络、穿越产业周期。",
+      "author": null
+    },
+    {
+      "title": "美国出口管制生效后，高端GPU长期租赁市场出现价格松动，两周跌30%-40%！",
+      "url": "https://www.esmchina.com/news/14885.html",
+      "published_at": null,
+      "summary": "两周跌30%-40%！美国出口管制生效后，高端GPU长期租赁市场出现价格松动",
+      "author": null
+    },
+    {
+      "title": "小米手机平板又迎一轮普调，涨幅最高1000元",
+      "url": "https://www.esmchina.com/news/14884.html",
+      "published_at": null,
+      "summary": "这已是小米年内多轮价格调整的最新一轮。",
+      "author": null
+    },
+    {
+      "title": "估值150亿，Arm战投高通服务器CPU对手",
+      "url": "https://www.esmchina.com/news/14883.html",
+      "published_at": null,
+      "summary": "在GPU几乎垄断AI算力叙事的当下，一家CPU初创公司，却悄然撬动了一场超2亿美元的资本局。",
+      "author": null
+    },
+    {
+      "title": "DeepSeek开源昇腾生产级推理代码，实测数据曝光",
+      "url": "https://www.esmchina.com/news/14882.html",
+      "published_at": null,
+      "summary": "12月1日，DeepSeek通过官微宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。",
+      "author": null
+    },
     {
       "title": "华邦电与欧日美客户敲定车用DRAM长约，今年销售额超200亿新台币",
       "url": "https://www.esmchina.com/news/14879.html",
@@ -143,41 +178,6 @@
       "url": "https://www.esmchina.com/news/14864.html",
       "published_at": null,
       "summary": "据外媒报道，高通日前向CEO和CFO授予6500万美元股票激励，但该奖励与一系列从250美元到500美元不等的股价里程碑挂钩。",
-      "author": null
-    },
-    {
-      "title": "【有奖直播】商业航天品振的选型和应用",
-      "url": "https://www.eet-china.com/ee-live/entry/jfvny_20270105.html",
-      "published_at": null,
-      "summary": "商业航天晶振选型+答疑，提问赢快充电源。",
-      "author": null
-    },
-    {
-      "title": "【直播】高压PowiGaN如何把GaN的优势，从充电器一路带到AI电源",
-      "url": "https://www.eet-china.com/webinars/entry/PI_20261222.html",
-      "published_at": null,
-      "summary": "从快充到AI数据中心，高压GaN打通200W-4kW+。",
-      "author": null
-    },
-    {
-      "title": "2.1亿欧元入股，三星成ams OSRAM最大股东",
-      "url": "https://www.esmchina.com/news/14857.html",
-      "published_at": null,
-      "summary": "三星显示（Samsung Display）与艾迈斯欧司朗（ams OSRAM）共同宣布一项重磅合作。三星显示将斥资2.1亿欧元认购艾迈斯欧司朗的新发行股份，交易完成后将成为其最大股东。",
-      "author": null
-    },
-    {
-      "title": "整体缩水约14%，vivo砍最狠，荣耀例外！八家手机厂商2027出货目标集体下调",
-      "url": "https://www.esmchina.com/news/14856.html",
-      "published_at": null,
-      "summary": "苹果、三星降幅最小，vivo、小米降幅最高。",
-      "author": null
-    },
-    {
-      "title": "订单与产出之间，AI硬件的隐性成本",
-      "url": "https://www.esmchina.com/news/14855.html",
-      "published_at": null,
-      "summary": "AI芯片造出来了，为什么还是不够卖？",
       "author": null
     }
   ],

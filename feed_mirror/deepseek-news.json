@@ -2,8 +2,8 @@
   "source": "deepseek-news",
   "name": "DeepSeek News",
   "feed_url": "https://api-docs.deepseek.com/news",
-  "fetched_at": "2026-12-01T14:38:54.076762+00:00",
-  "next_refresh_at": "2026-12-01T15:08:54.076762+00:00",
+  "fetched_at": "2026-12-02T12:53:44.031725+00:00",
+  "next_refresh_at": "2026-12-02T13:23:44.031725+00:00",
   "entries": [],
   "errors": [
     {
