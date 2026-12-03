@@ -2,8 +2,8 @@
   "source": "ocp-news",
   "name": "Open Compute Project news",
   "feed_url": "https://www.opencompute.org/news/feed/",
-  "fetched_at": "2026-12-02T12:53:39.386703+00:00",
-  "next_refresh_at": "2026-12-02T13:23:39.386703+00:00",
+  "fetched_at": "2026-12-03T15:38:56.067344+00:00",
+  "next_refresh_at": "2026-12-03T16:08:56.067344+00:00",
   "entries": [
     {
       "title": "How to Get Involved with the Open Compute Project",

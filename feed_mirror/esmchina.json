@@ -2,9 +2,37 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-02T12:53:57.932057+00:00",
-  "next_refresh_at": "2026-12-02T13:23:57.932057+00:00",
+  "fetched_at": "2026-12-03T15:39:14.464112+00:00",
+  "next_refresh_at": "2026-12-03T16:09:14.464112+00:00",
   "entries": [
+    {
+      "title": "晶华微立案调查中，5亿募资账户冻结",
+      "url": "https://www.esmchina.com/news/14893.html",
+      "published_at": null,
+      "summary": "晶华微（688130.SH）发布《关于立案调查进展暨风险提示公告》，显示中国证监会针对公司及控股股东吕汉泉的调查仍在进行中，目前尚未形成结论性意见或决定。",
+      "author": null
+    },
+    {
+      "title": "DRAM龙头押注ASIC定制，翱捷创芯获长鑫9亿元战略投资",
+      "url": "https://www.esmchina.com/news/14892.html",
+      "published_at": null,
+      "summary": "翱捷科技披露，其控股子公司翱捷创芯科技（上海）有限公司拟通过增资扩股引入两名战略投资者，合计金额10亿元。",
+      "author": null
+    },
+    {
+      "title": "iPhone Duo屏幕问题频发，替换屏短缺：有钱也未必修得上",
+      "url": "https://www.esmchina.com/news/14891.html",
+      "published_at": null,
+      "summary": "在维修方式上，苹果的售后流程经历了调整。",
+      "author": null
+    },
+    {
+      "title": "福特百年工厂将停产，德国造车时代要结束了？",
+      "url": "https://www.esmchina.com/news/14890.html",
+      "published_at": null,
+      "summary": "此次停产意味着福特在德国近百年的整车制造历史将告一段落。",
+      "author": null
+    },
     {
       "title": "迈向2.6万亿美元的半导体市场：你的订单，真的靠谱吗？",
       "url": "https://www.esmchina.com/news/14881.html",
@@ -150,34 +178,6 @@
       "url": "https://www.esmchina.com/news/14862.html",
       "published_at": null,
       "summary": "非洲智能手机出货跌40%，功能机反涨27%。当存储成本冲破百元机价格带，技术第一次坦率地倒退了。",
-      "author": null
-    },
-    {
-      "title": "1-10月中国电子行业利润翻倍，算力需求成关键驱动力",
-      "url": "https://www.esmchina.com/news/14867.html",
-      "published_at": null,
-      "summary": "人工智能算力需求持续增加，带动存储芯片和周边制造等相关行业利润持续增长。",
-      "author": null
-    },
-    {
-      "title": "美方宣布对14个经济体加征301关税，中方坚决反对，多国表态反驳",
-      "url": "https://www.esmchina.com/news/14866.html",
-      "published_at": null,
-      "summary": "个别国家以“产能过剩”为名，行保护主义之实。",
-      "author": null
-    },
-    {
-      "title": "英伟达暂停东南亚四国AI服务器交付，整机排产与订单交付节奏被打断",
-      "url": "https://www.esmchina.com/news/14865.html",
-      "published_at": null,
-      "summary": "东南亚的AI服务器，被英伟达按了暂停键",
-      "author": null
-    },
-    {
-      "title": "高通裁员之际向CEO和CFO授予6500万美元股票激励",
-      "url": "https://www.esmchina.com/news/14864.html",
-      "published_at": null,
-      "summary": "据外媒报道，高通日前向CEO和CFO授予6500万美元股票激励，但该奖励与一系列从250美元到500美元不等的股价里程碑挂钩。",
       "author": null
     }
   ],
