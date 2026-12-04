@@ -2,9 +2,16 @@
   "source": "ocp-news",
   "name": "Open Compute Project news",
   "feed_url": "https://www.opencompute.org/news/feed/",
-  "fetched_at": "2026-12-03T15:38:56.067344+00:00",
-  "next_refresh_at": "2026-12-03T16:08:56.067344+00:00",
+  "fetched_at": "2026-12-04T08:52:20.735922+00:00",
+  "next_refresh_at": "2026-12-04T09:22:20.735922+00:00",
   "entries": [
+    {
+      "title": "Designing the 1 MW AI Rack: Inside OCP Tech Day at Digital Infrastructure World 2027",
+      "url": "https://www.opencompute.org/news/designing-the-1-mw-ai-rack-inside-ocp-tech-day-at-digital-infrastructure-world-2027/",
+      "published_at": "2026-12-03T18:11:52+00:00",
+      "summary": "Digital Infrastructure World 2027 was created to bring the information technology (IT) and operational technology (OT) communities together for the first time in a single event dedicated to designing and scaling AI data centers. Developed by CloserStill Media in collaboration with the Open Compute Project Foundation (OCP), the conference puts the teams designing in-rack compute [&#8230;] The post Designing the 1 MW AI Rack: Inside OCP Tech Day at Digital Infrastructure World 2027 appeared first on Open Compute Project .",
+      "author": "allie@opencompute.org"
+    },
     {
       "title": "How to Get Involved with the Open Compute Project",
       "url": "https://www.opencompute.org/news/how-to-get-involved-with-the-open-compute-project-2/",
@@ -66,13 +73,6 @@
       "url": "https://www.opencompute.org/news/realizing-the-ocp-open-data-center-ecosystem-vision/",
       "published_at": "2026-10-12T20:38:00+00:00",
       "summary": "In just four years AI has transformed the data center world from the ground up, with unprecedented compute needs driving new technology from chip to grid, with power densities on track to reach and then surpass 1MW in a single rack. The OCP Community has dramatically expanded, as hundreds of new companies from diverse industries [&#8230;] The post Realizing the OCP Open Data Center Ecosystem Vision appeared first on Open Compute Project .",
-      "author": "OCP Editorial"
-    },
-    {
-      "title": "Open Compute Project Foundation Launches OCP Nexus to Make 15 Years of Open Hardware Knowledge Easier to Explore",
-      "url": "https://www.opencompute.org/news/open-compute-project-foundation-launches-ocp-nexus-to-make-15-years-of-open-hardware-knowledge-easier-to-explore/",
-      "published_at": "2026-10-12T15:00:00+00:00",
-      "summary": "New AI assistant provides conversational access to OCP technical resources and helps attendees navigate the 2026 OCP Global Summit The Open Compute Project (OCP) Foundation today announced OCP Nexus™, an AI knowledge assistant that helps engineers, architects, procurement teams and other community members find and explore OCP resources through natural-language conversations. Launching in conjunction with [&#8230;] The post Open Compute Project Foundation Launches OCP Nexus to Make 15 Years of Open Hardware Knowledge Easier to Explore appeared first on Open Compute Project .",
       "author": "OCP Editorial"
     }
   ],
