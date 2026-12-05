@@ -2,9 +2,30 @@
   "source": "cxl-consortium-news",
   "name": "CXL Consortium press room",
   "feed_url": "https://computeexpresslink.org/news/feed/",
-  "fetched_at": "2026-12-04T17:44:32.838788+00:00",
-  "next_refresh_at": "2026-12-04T18:14:32.838788+00:00",
+  "fetched_at": "2026-12-05T00:40:38.358570+00:00",
+  "next_refresh_at": "2026-12-05T01:10:38.358570+00:00",
   "entries": [
+    {
+      "title": "HPE breathes new life into DDR4 memory in servers built for DDR5",
+      "url": "https://computeexpresslink.org/news/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/?utm_source=rss&utm_medium=rss&utm_campaign=hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5",
+      "published_at": "2026-12-04T18:15:11+00:00",
+      "summary": "",
+      "author": "Nereus"
+    },
+    {
+      "title": "Microsoft becomes first company to use Intel’s EMIB packaging technology for Azure hardware",
+      "url": "https://computeexpresslink.org/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware/?utm_source=rss&utm_medium=rss&utm_campaign=microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware",
+      "published_at": "2026-12-04T18:12:28+00:00",
+      "summary": "",
+      "author": "Nereus"
+    },
+    {
+      "title": "Liqid Powers PNNL’s Abaco System with CXL Memory Pooling for AI Science",
+      "url": "https://computeexpresslink.org/news/liqid-powers-pnnls-abaco-system-with-cxl-memory-pooling-for-ai-science/?utm_source=rss&utm_medium=rss&utm_campaign=liqid-powers-pnnls-abaco-system-with-cxl-memory-pooling-for-ai-science",
+      "published_at": "2026-12-04T18:11:33+00:00",
+      "summary": "",
+      "author": "Nereus"
+    },
     {
       "title": "Synopsys Rolls Out First Complete CXL 4.0 IP for AI Memory Connectivity",
       "url": "https://computeexpresslink.org/news/synopsys-rolls-out-first-complete-cxl-4-0-ip-for-ai-memory-connectivity/?utm_source=rss&utm_medium=rss&utm_campaign=synopsys-rolls-out-first-complete-cxl-4-0-ip-for-ai-memory-connectivity",
@@ -51,27 +72,6 @@
       "title": "Compute Express Link Consortium debuts 4.0 spec to push past bandwidth bottlenecks",
       "url": "https://computeexpresslink.org/news/compute-express-link-consortium-debuts-4-0-spec-to-push-past-bandwidth-bottlenecks/?utm_source=rss&utm_medium=rss&utm_campaign=compute-express-link-consortium-debuts-4-0-spec-to-push-past-bandwidth-bottlenecks",
       "published_at": "2025-12-04T20:15:24+00:00",
-      "summary": "",
-      "author": "Nereus"
-    },
-    {
-      "title": "CXL Supports Higher Performance And DDN Enables Sovereign AI At SC25",
-      "url": "https://computeexpresslink.org/news/cxl-supports-higher-performance-and-ddn-enables-sovereign-ai-at-sc25/?utm_source=rss&utm_medium=rss&utm_campaign=cxl-supports-higher-performance-and-ddn-enables-sovereign-ai-at-sc25",
-      "published_at": "2025-12-04T20:14:33+00:00",
-      "summary": "",
-      "author": "Nereus"
-    },
-    {
-      "title": "CXL Adds Port Bundling to Quench AI Thirst",
-      "url": "https://computeexpresslink.org/news/cxl-adds-port-bundling-to-quench-ai-thirst/?utm_source=rss&utm_medium=rss&utm_campaign=cxl-adds-port-bundling-to-quench-ai-thirst",
-      "published_at": "2025-12-04T20:13:30+00:00",
-      "summary": "",
-      "author": "Nereus"
-    },
-    {
-      "title": "CXL Consortium Members – Statements of Support for CXL 4.0 Specification",
-      "url": "https://computeexpresslink.org/news/cxl-consortium-members-statements-of-support-for-cxl-4-0-specification/?utm_source=rss&utm_medium=rss&utm_campaign=cxl-consortium-members-statements-of-support-for-cxl-4-0-specification",
-      "published_at": "2025-11-18T13:00:43+00:00",
       "summary": "",
       "author": "Nereus"
     }
