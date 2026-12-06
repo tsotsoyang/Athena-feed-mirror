@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-06T15:52:56.498336+00:00",
-  "next_refresh_at": "2026-12-06T16:22:56.498336+00:00",
+  "fetched_at": "2026-12-06T22:38:54.435023+00:00",
+  "next_refresh_at": "2026-12-06T23:08:54.435023+00:00",
   "entries": [
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
