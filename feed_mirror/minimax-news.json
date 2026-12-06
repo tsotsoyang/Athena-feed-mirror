@@ -2,8 +2,8 @@
   "source": "minimax-news",
   "name": "MiniMax News",
   "feed_url": "https://www.minimax.io/news",
-  "fetched_at": "2026-12-05T23:52:12.420978+00:00",
-  "next_refresh_at": "2026-12-06T00:22:12.420978+00:00",
+  "fetched_at": "2026-12-06T06:06:38.378693+00:00",
+  "next_refresh_at": "2026-12-06T06:36:38.378693+00:00",
   "entries": [
     {
       "title": "MiniMax Speech 2.8: Breathing life into AI voice - MiniMax News | MiniMax",
