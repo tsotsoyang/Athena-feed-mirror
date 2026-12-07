@@ -2,9 +2,51 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-06T22:39:03.145098+00:00",
-  "next_refresh_at": "2026-12-06T23:09:03.145098+00:00",
+  "fetched_at": "2026-12-07T04:01:43.232147+00:00",
+  "next_refresh_at": "2026-12-07T04:31:43.232147+00:00",
   "entries": [
+    {
+      "title": "84.29亿现金“追光”：豪威集团跨界收购镭芯光电，同日收到上交所问询函",
+      "url": "https://www.esmchina.com/news/14901.html",
+      "published_at": null,
+      "summary": "跨界“追光”背后：溢价、商誉与资金压力并存。",
+      "author": null
+    },
+    {
+      "title": "“见一次特朗普加一千亿“？魏哲家一句玩笑，道破台积电美厂投资真相",
+      "url": "https://www.esmchina.com/news/14902.html",
+      "published_at": null,
+      "summary": "当地时间12月4日，台积电位于美国亚利桑那州凤凰城园区的第五座晶圆厂（P5）正式破土动工。",
+      "author": null
+    },
+    {
+      "title": "美光宣布退出移动NAND市场",
+      "url": "https://www.esmchina.com/news/14900.html",
+      "published_at": null,
+      "summary": "美光（Micron）董事长兼首席执行官桑杰·梅赫罗特拉（Sanjay Mehrotra）日前在参加第30届瑞银（UBS）全球科技与AI大会时表示，公司已基本退出移动NAND闪存市场，将核心产能全面转向数据中心SSD与AI存储。",
+      "author": null
+    },
+    {
+      "title": "SK海力士24GB LPDDR5X明年停产：官方称可按需复产，市场判断短期难回",
+      "url": "https://www.esmchina.com/news/14899.html",
+      "published_at": null,
+      "summary": "内存一涨价，旗舰顶配先消失",
+      "author": null
+    },
+    {
+      "title": "2026服务器CPU份额，Arm真的超x86了？",
+      "url": "https://www.esmchina.com/news/14887.html",
+      "published_at": null,
+      "summary": "在数据中心CPU市场，Mercury说Arm的份额20%，IDC给48%，Counterpoint给25%。到底怎么回事？",
+      "author": null
+    },
+    {
+      "title": "Intel的桌面CPU份额回升，但盘子小了23.5%",
+      "url": "https://www.esmchina.com/news/14886.html",
+      "published_at": null,
+      "summary": "份额回到70.1%，同期桌面盘子缩了23.5%。Intel赢回了市场，但市场可没有更好...",
+      "author": null
+    },
     {
       "title": "多频段雷达感知解决方案",
       "url": "https://www.esmchina.com/news/14898.html",
@@ -136,48 +178,6 @@
       "url": "https://www.esmchina.com/news/14876.html",
       "published_at": null,
       "summary": "中国商务部与海关总署近日联合发布2026年第63号公告，宣布对部分腿式机器人及相关物项实施出口管制。新规将于今年12月29日正式生效。",
-      "author": null
-    },
-    {
-      "title": "村田要“砍代理”？力源信息：不属实，合作仍在",
-      "url": "https://www.esmchina.com/news/14875.html",
-      "published_at": null,
-      "summary": "村田多年来一直是力源信息代理的第一大产品线。",
-      "author": null
-    },
-    {
-      "title": "现在AI服务器“第三大”成本项，是几分钱的电容？",
-      "url": "https://www.esmchina.com/news/14860.html",
-      "published_at": null,
-      "summary": "一个机架用掉几十万颗电容，一颗不到一分钱。高盛说它已是AI服务器第三大成本项，而交期排到了一年后。",
-      "author": null
-    },
-    {
-      "title": "特朗普高调“剧透”，英伟达神秘芯片将让Blackwell过时",
-      "url": "https://www.esmchina.com/news/14874.html",
-      "published_at": null,
-      "summary": "特朗普日前在抵达华盛顿特区时向媒体透露，英伟达即将推出两款性能远超当前Blackwell架构的全新芯片。",
-      "author": null
-    },
-    {
-      "title": "1.2万人调研，个人AI的真正入口，不是手机",
-      "url": "https://www.esmchina.com/news/14873.html",
-      "published_at": null,
-      "summary": "高通近期针对全球六大市场1.2万名可穿戴设备用户及潜在消费者的调研显示，市场已准备好迎接这种更深层的人机关系，而智能可穿戴设备正是承载这一愿景的核心载体。",
-      "author": null
-    },
-    {
-      "title": "三星设独立机器人团队推进晶圆厂无人化，2027年技术评估，2028年晶圆厂部署",
-      "url": "https://www.esmchina.com/news/14872.html",
-      "published_at": null,
-      "summary": "三星要让机器人进晶圆厂“打工”了",
-      "author": null
-    },
-    {
-      "title": "2026医疗供应链25强出炉，AI与韧性重塑美国市场格局",
-      "url": "https://www.esmchina.com/news/14870.html",
-      "published_at": null,
-      "summary": "临床协作、供应链韧性与AI数字化构成三大主线。",
       "author": null
     }
   ],
