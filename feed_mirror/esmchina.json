@@ -2,9 +2,16 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-07T04:01:43.232147+00:00",
-  "next_refresh_at": "2026-12-07T04:31:43.232147+00:00",
+  "fetched_at": "2026-12-07T15:58:36.478271+00:00",
+  "next_refresh_at": "2026-12-07T16:28:36.478271+00:00",
   "entries": [
+    {
+      "title": "美制设备输华许可未批，Solidigm放弃450亿美元NAND建厂计划",
+      "url": "https://www.esmchina.com/news/14903.html",
+      "published_at": null,
+      "summary": "许可没批，Solidigm纽约450亿美元的厂黄了",
+      "author": null
+    },
     {
       "title": "84.29亿现金“追光”：豪威集团跨界收购镭芯光电，同日收到上交所问询函",
       "url": "https://www.esmchina.com/news/14901.html",
@@ -13,10 +20,10 @@
       "author": null
     },
     {
-      "title": "“见一次特朗普加一千亿“？魏哲家一句玩笑，道破台积电美厂投资真相",
+      "title": "“见一次特朗普加一千亿“？魏哲家一句玩笑，道破台积电赴美投资真相",
       "url": "https://www.esmchina.com/news/14902.html",
       "published_at": null,
-      "summary": "当地时间12月4日，台积电位于美国亚利桑那州凤凰城园区的第五座晶圆厂（P5）正式破土动工。",
+      "summary": "当地时间12月4日，台积电位于美国亚利桑那州凤凰城园区的第五座晶圆厂（P5）正式破土动工。台积电董事长魏哲家在随后的致辞中半开玩笑地调侃道：“每次与特朗普见面，台积电都要追加1000亿美元投资。”",
       "author": null
     },
     {
@@ -171,13 +178,6 @@
       "url": "https://www.esmchina.com/news/14877.html",
       "published_at": null,
       "summary": "一收一放之间，英伟达的AI芯片正在按新的监管边界重新分配流向。",
-      "author": null
-    },
-    {
-      "title": "中国商务部：部分高性能腿式机器人纳入出口管制",
-      "url": "https://www.esmchina.com/news/14876.html",
-      "published_at": null,
-      "summary": "中国商务部与海关总署近日联合发布2026年第63号公告，宣布对部分腿式机器人及相关物项实施出口管制。新规将于今年12月29日正式生效。",
       "author": null
     }
   ],

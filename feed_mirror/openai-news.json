@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-07T04:01:26.339090+00:00",
-  "next_refresh_at": "2026-12-07T04:31:26.339090+00:00",
+  "fetched_at": "2026-12-07T15:58:21.412740+00:00",
+  "next_refresh_at": "2026-12-07T16:28:21.412740+00:00",
   "entries": [
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
