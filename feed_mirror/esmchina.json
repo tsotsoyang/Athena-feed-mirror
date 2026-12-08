@@ -2,9 +2,37 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-07T15:58:36.478271+00:00",
-  "next_refresh_at": "2026-12-07T16:28:36.478271+00:00",
+  "fetched_at": "2026-12-08T04:55:18.490126+00:00",
+  "next_refresh_at": "2026-12-08T05:25:18.490126+00:00",
   "entries": [
+    {
+      "title": "ST人形机器人策略：不做“大脑”，聚焦“小脑”与末端控制",
+      "url": "https://www.esmchina.com/news/14906.html",
+      "published_at": null,
+      "summary": "ST不制造也不销售机器人，只以半导体系统方案切入人形机器人领域。",
+      "author": null
+    },
+    {
+      "title": "传SK海力士正研究给HBM基底芯片加算力",
+      "url": "https://www.esmchina.com/news/14905.html",
+      "published_at": null,
+      "summary": "存内计算，卷到HBM了",
+      "author": null
+    },
+    {
+      "title": "AI玩偶触摸交互|矽海2026触摸核心解决方案",
+      "url": "https://www.esmchina.com/news/14904.html",
+      "published_at": null,
+      "summary": "从头部轻触到侧面抚摸，触摸交互让AI玩偶能够根据用户的接触做出回应。矽海面向毛绒及硅胶覆盖结构下的触摸检测需求，采用AS9078Q触摸控制芯片与分区式薄膜FPC模组相结合的方案，通过四区感应、柔性贴合和软件事件判断，为语音、灯光及动作反馈提供触摸输入。",
+      "author": null
+    },
+    {
+      "title": "玻璃基板的量产，集体跳票了",
+      "url": "https://www.esmchina.com/news/14888.html",
+      "published_at": null,
+      "summary": "2023年公布的玻璃基板，至今没有一款商用产品用上它。多家厂商在同一年推迟了量产时间表。",
+      "author": null
+    },
     {
       "title": "美制设备输华许可未批，Solidigm放弃450亿美元NAND建厂计划",
       "url": "https://www.esmchina.com/news/14903.html",
@@ -150,34 +178,6 @@
       "url": "https://www.esmchina.com/news/14883.html",
       "published_at": null,
       "summary": "在GPU几乎垄断AI算力叙事的当下，一家CPU初创公司，却悄然撬动了一场超2亿美元的资本局。",
-      "author": null
-    },
-    {
-      "title": "DeepSeek开源昇腾生产级推理代码，实测数据曝光",
-      "url": "https://www.esmchina.com/news/14882.html",
-      "published_at": null,
-      "summary": "12月1日，DeepSeek通过官微宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。",
-      "author": null
-    },
-    {
-      "title": "华邦电与欧日美客户敲定车用DRAM长约，今年销售额超200亿新台币",
-      "url": "https://www.esmchina.com/news/14879.html",
-      "published_at": null,
-      "summary": "华邦电与欧日美客户敲定车用DRAM长约",
-      "author": null
-    },
-    {
-      "title": "强制使用Fleet Intelligence，英伟达国家安全与出口管制合规再升级",
-      "url": "https://www.esmchina.com/news/14878.html",
-      "published_at": null,
-      "summary": "当地时间11月30日，全球人工智能芯片巨头英伟达（NVIDIA）发布重磅公告，宣布全面扩大其国家安全和出口管制合规计划。",
-      "author": null
-    },
-    {
-      "title": "断供东南亚四国、以色列扩至20万颗：英伟达AI芯片流向按新规重划",
-      "url": "https://www.esmchina.com/news/14877.html",
-      "published_at": null,
-      "summary": "一收一放之间，英伟达的AI芯片正在按新的监管边界重新分配流向。",
       "author": null
     }
   ],
