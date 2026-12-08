@@ -2,9 +2,37 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-08T04:55:18.490126+00:00",
-  "next_refresh_at": "2026-12-08T05:25:18.490126+00:00",
+  "fetched_at": "2026-12-08T16:15:44.782234+00:00",
+  "next_refresh_at": "2026-12-08T16:45:44.782234+00:00",
   "entries": [
+    {
+      "title": "特斯拉SpaceX合并黄了！3.4万亿梦碎",
+      "url": "https://www.esmchina.com/news/14910.html",
+      "published_at": null,
+      "summary": "12月7日，特斯拉与太空探索技术公司（SpaceX）分别向美国证券交易委员会（SEC）提交文件，正式宣布终止潜在的业务合并谈判，双方为此设立的特别委员会同步解散。",
+      "author": null
+    },
+    {
+      "title": "存储强周期下，三星意欲退出SiC/GaN市场",
+      "url": "https://www.esmchina.com/news/14909.html",
+      "published_at": null,
+      "summary": "综合多方产业链信息核实，三星目前对碳化硅（SiC）与氮化镓（GaN）业务进行了战略性调整，放缓了下一代功率半导体的商业化推进步伐。",
+      "author": null
+    },
+    {
+      "title": "英伟达、微软、OpenAI与Notion联署互操作公开信：智能体上下文可跨工具携带，对话记忆仍可留本地",
+      "url": "https://www.esmchina.com/news/14908.html",
+      "published_at": null,
+      "summary": "英伟达、微软、OpenAI与Notion联署互操作公开信",
+      "author": null
+    },
+    {
+      "title": "全球高端电视Q3出货量增31%：三星走量、LG走价",
+      "url": "https://www.esmchina.com/news/14907.html",
+      "published_at": null,
+      "summary": "三星在2026年第三季度继续保持全球最大高端电视品牌的地位，出货量同比增长49%。",
+      "author": null
+    },
     {
       "title": "ST人形机器人策略：不做“大脑”，聚焦“小脑”与末端控制",
       "url": "https://www.esmchina.com/news/14906.html",
@@ -48,7 +76,7 @@
       "author": null
     },
     {
-      "title": "“见一次特朗普加一千亿“？魏哲家一句玩笑，道破台积电赴美投资真相",
+      "title": "“见一次特朗普加一千亿”？魏哲家一句玩笑，道破台积电赴美投资真相",
       "url": "https://www.esmchina.com/news/14902.html",
       "published_at": null,
       "summary": "当地时间12月4日，台积电位于美国亚利桑那州凤凰城园区的第五座晶圆厂（P5）正式破土动工。台积电董事长魏哲家在随后的致辞中半开玩笑地调侃道：“每次与特朗普见面，台积电都要追加1000亿美元投资。”",
@@ -150,34 +178,6 @@
       "url": "https://www.esmchina.com/news/14890.html",
       "published_at": null,
       "summary": "此次停产意味着福特在德国近百年的整车制造历史将告一段落。",
-      "author": null
-    },
-    {
-      "title": "迈向2.6万亿美元的半导体市场：你的订单，真的靠谱吗？",
-      "url": "https://www.esmchina.com/news/14881.html",
-      "published_at": null,
-      "summary": "从需求感知到韧性设计：如何识别真实需求、布局供应网络、穿越产业周期。",
-      "author": null
-    },
-    {
-      "title": "美国出口管制生效后，高端GPU长期租赁市场出现价格松动，两周跌30%-40%！",
-      "url": "https://www.esmchina.com/news/14885.html",
-      "published_at": null,
-      "summary": "两周跌30%-40%！美国出口管制生效后，高端GPU长期租赁市场出现价格松动",
-      "author": null
-    },
-    {
-      "title": "小米手机平板又迎一轮普调，涨幅最高1000元",
-      "url": "https://www.esmchina.com/news/14884.html",
-      "published_at": null,
-      "summary": "这已是小米年内多轮价格调整的最新一轮。",
-      "author": null
-    },
-    {
-      "title": "估值150亿，Arm战投高通服务器CPU对手",
-      "url": "https://www.esmchina.com/news/14883.html",
-      "published_at": null,
-      "summary": "在GPU几乎垄断AI算力叙事的当下，一家CPU初创公司，却悄然撬动了一场超2亿美元的资本局。",
       "author": null
     }
   ],
