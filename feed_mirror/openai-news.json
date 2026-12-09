@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-09T01:59:57.984336+00:00",
-  "next_refresh_at": "2026-12-09T02:29:57.984336+00:00",
+  "fetched_at": "2026-12-09T14:39:39.707333+00:00",
+  "next_refresh_at": "2026-12-09T15:09:39.707333+00:00",
   "entries": [
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",

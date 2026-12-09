@@ -2,9 +2,37 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-09T02:00:12.598490+00:00",
-  "next_refresh_at": "2026-12-09T02:30:12.598490+00:00",
+  "fetched_at": "2026-12-09T14:39:56.523189+00:00",
+  "next_refresh_at": "2026-12-09T15:09:56.523189+00:00",
   "entries": [
+    {
+      "title": "基于物理产品的数字资产，国创基础资源库加速产业价值释放",
+      "url": "https://www.esmchina.com/news/14915.html",
+      "published_at": null,
+      "summary": "在制造业数字化转型与国产工业软件加速发展的背景下，工业基础数据正从企业内部的隐性积累，走向可共享、可复用、可流通的数字资产。",
+      "author": null
+    },
+    {
+      "title": "2026 Q3全球手机芯片份额出炉：联发科居首，海思翻倍",
+      "url": "https://www.esmchina.com/news/14914.html",
+      "published_at": null,
+      "summary": "Counterpoint Research日前发布了2026年第三季度全球智能手机AP-SoC市场追踪报告。数据显示，受上游成本及供应链策略调整影响，当季全球智能手机芯片市场明显承压。",
+      "author": null
+    },
+    {
+      "title": "AI+消费电子应用论坛：当终端从“工具”变成“场景伙伴”，端侧AI的算力、存储与感知之变",
+      "url": "https://www.esmchina.com/news/14913.html",
+      "published_at": null,
+      "summary": "来自算力芯片、时钟方案、开源连接、存储架构与视觉感知五个环节的多家产业链企业依次登台，展示了推动终端从“工具”变成“场景伙伴”的技术路径。",
+      "author": null
+    },
+    {
+      "title": "三星145亿美元收购美国Modexus，加码AI数据中心冷却",
+      "url": "https://www.esmchina.com/news/14912.html",
+      "published_at": null,
+      "summary": "145亿美元！三星史上最大收购",
+      "author": null
+    },
     {
       "title": "年营收超250亿美元，亚马逊公布自研芯片最新进展",
       "url": "https://www.esmchina.com/news/14911.html",
@@ -150,34 +178,6 @@
       "url": "https://www.esmchina.com/news/14894.html",
       "published_at": null,
       "summary": "长江存储（YMTC）连续两个季度位居NAND闪存比特出货量第三，市场份额为16%，较去年同期提升近4个百分点。",
-      "author": null
-    },
-    {
-      "title": "沃时电子李杰：分销商的价值，不止于货源",
-      "url": "https://www.esmchina.com/news/14787.html",
-      "published_at": null,
-      "summary": "2023年9月，《国际电子商情》曾专访过上海沃时电子（以下简称“沃时”）董事长吴剑强。彼时行业正处下行期，消费电子需求疲软，产业链处于去库存阶段，沃时交出了坚持“多品牌、多业务形态”的答卷。三年后的今天，AI需求爆发带动存储等核心元器件行情持续上行，这家混合型分销商又如何自我定位？",
-      "author": null
-    },
-    {
-      "title": "HBM定制权，可能正在离开存储厂",
-      "url": "https://www.esmchina.com/news/14889.html",
-      "published_at": null,
-      "summary": "英伟达让三星、SK海力士、美光统一用台积电先进工艺做HBM的base die：定制权从存储厂手里，转到了系统公司手里。",
-      "author": null
-    },
-    {
-      "title": "DRAM龙头押注ASIC定制，翱捷创芯获长鑫9亿元战略投资",
-      "url": "https://www.esmchina.com/news/14892.html",
-      "published_at": null,
-      "summary": "翱捷科技披露，其控股子公司翱捷创芯科技（上海）有限公司拟通过增资扩股引入两名战略投资者，合计金额10亿元。",
-      "author": null
-    },
-    {
-      "title": "iPhone Duo屏幕问题频发，替换屏短缺：有钱也未必修得上",
-      "url": "https://www.esmchina.com/news/14891.html",
-      "published_at": null,
-      "summary": "在维修方式上，苹果的售后流程经历了调整。",
       "author": null
     }
   ],
