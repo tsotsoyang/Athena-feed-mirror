@@ -2,9 +2,16 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-08T16:15:44.782234+00:00",
-  "next_refresh_at": "2026-12-08T16:45:44.782234+00:00",
+  "fetched_at": "2026-12-09T02:00:12.598490+00:00",
+  "next_refresh_at": "2026-12-09T02:30:12.598490+00:00",
   "entries": [
+    {
+      "title": "年营收超250亿美元，亚马逊公布自研芯片最新进展",
+      "url": "https://www.esmchina.com/news/14911.html",
+      "published_at": null,
+      "summary": "在2026亚马逊云科技re:Invent全球大会上，亚马逊公布了其三大自研芯片家族的最新进展。",
+      "author": null
+    },
     {
       "title": "特斯拉SpaceX合并黄了！3.4万亿梦碎",
       "url": "https://www.esmchina.com/news/14910.html",
@@ -171,13 +178,6 @@
       "url": "https://www.esmchina.com/news/14891.html",
       "published_at": null,
       "summary": "在维修方式上，苹果的售后流程经历了调整。",
-      "author": null
-    },
-    {
-      "title": "福特百年工厂将停产，德国造车时代要结束了？",
-      "url": "https://www.esmchina.com/news/14890.html",
-      "published_at": null,
-      "summary": "此次停产意味着福特在德国近百年的整车制造历史将告一段落。",
       "author": null
     }
   ],
