@@ -2,8 +2,8 @@
   "source": "cxl-consortium-news",
   "name": "CXL Consortium press room",
   "feed_url": "https://computeexpresslink.org/news/feed/",
-  "fetched_at": "2026-12-09T14:39:39.295931+00:00",
-  "next_refresh_at": "2026-12-09T15:09:39.295931+00:00",
+  "fetched_at": "2026-12-10T05:30:43.998294+00:00",
+  "next_refresh_at": "2026-12-10T06:00:43.998294+00:00",
   "entries": [
     {
       "title": "HPE breathes new life into DDR4 memory in servers built for DDR5",

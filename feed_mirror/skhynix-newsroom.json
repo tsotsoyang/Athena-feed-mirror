@@ -2,77 +2,77 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-09T14:39:37.468058+00:00",
-  "next_refresh_at": "2026-12-09T15:09:37.468058+00:00",
+  "fetched_at": "2026-12-10T05:30:42.191742+00:00",
+  "next_refresh_at": "2026-12-10T06:00:42.191742+00:00",
   "entries": [
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
+      "published_at": "2026-12-10T01:11:54+00:00",
+      "summary": "▲ 321-layer QLC NAND, used to store model files, training data, and operational records",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-7/",
+      "published_at": "2026-12-10T01:10:05+00:00",
+      "summary": "▲ LPDDR5X, used as working memory in on-site devices with limited power and space",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-6/",
+      "published_at": "2026-12-10T01:07:01+00:00",
+      "summary": "▲ DDR5 RDIMM, used as working memory in central data centers and regional servers",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-5/",
+      "published_at": "2026-12-10T01:04:07+00:00",
+      "summary": "▲ HBM4, used to supply data to accelerators in AI servers",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-4/",
+      "published_at": "2026-12-10T01:02:14+00:00",
+      "summary": "▲ As power and space constraints become more stringent closer to on-site devices, each location requires an appropriate combination of memory technologies.",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-3/",
+      "published_at": "2026-12-10T01:00:11+00:00",
+      "summary": "▲ On-device inference requires memory to meet task-specific response deadlines, while model training demands high throughput. The two processes are connected through selected records from real-world operation and updated model weights.",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-2/",
+      "published_at": "2026-12-10T00:57:16+00:00",
+      "summary": "▲ Physical AI relies on different types of sensor data and operates within different response-time constraints at each stage of decision-making.",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-1/",
+      "published_at": "2026-12-10T00:50:18+00:00",
+      "summary": "▲ Physical AI overlaps conceptually with embodied AI and cyber-physical systems, while edge AI intersects with these concepts depending on where computation takes place.",
+      "author": "SK hynix"
+    },
+    {
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4/",
+      "published_at": "2026-12-10T00:00:57+00:00",
+      "summary": "AI doesn’t wait. The foundations of every industry are already cracking. This isn’t a story about one sector. Manufacturing. Finance. Healthcare. Data centers. The entire industrial order is being rebuilt around AI — and it’s happening now. Knowing about AI",
+      "author": "Professor Kyusang Lee and Dr. Byungjoon Bae, University of Virginia (UVA)"
+    },
     {
       "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
       "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-12/",
       "published_at": "2026-11-20T07:38:41+00:00",
       "summary": "▲ The company introduction section, presenting SK hynix’s history and vision along with its HBM development journey and latest product status",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-11/",
-      "published_at": "2026-11-20T07:37:19+00:00",
-      "summary": "▲ SK hynix’s main server DRAM products",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-10/",
-      "published_at": "2026-11-20T07:36:09+00:00",
-      "summary": "▲ SK hynix’s main eSSD products",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-9/",
-      "published_at": "2026-11-20T07:35:01+00:00",
-      "summary": "▲ SK hynix’s main HBM products",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-8/",
-      "published_at": "2026-11-20T07:04:31+00:00",
-      "summary": "▲ Visitors examining a structural model of Custom HBM Array",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-7/",
-      "published_at": "2026-11-20T07:03:03+00:00",
-      "summary": "▲ Visitors examining a brochure introducing the Compute-using-DRAM solution",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-6/",
-      "published_at": "2026-11-20T07:01:36+00:00",
-      "summary": "▲ Visitors watching a demo video in the KV Cache Offloading over CXL zone",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-5/",
-      "published_at": "2026-11-20T06:59:38+00:00",
-      "summary": "▲ A demonstration of token-sharing technology based on CXL pooled memory",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-4/",
-      "published_at": "2026-11-20T06:58:03+00:00",
-      "summary": "▲ A demonstration of AI agent serving technology using computational pooled memory",
-      "author": "SK hynix"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-3/",
-      "published_at": "2026-11-20T06:56:09+00:00",
-      "summary": "▲ Visitors touring the MARS section",
       "author": "SK hynix"
     }
   ],

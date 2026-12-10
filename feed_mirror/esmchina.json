@@ -2,9 +2,23 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-09T14:39:56.523189+00:00",
-  "next_refresh_at": "2026-12-09T15:09:56.523189+00:00",
+  "fetched_at": "2026-12-10T05:31:01.632431+00:00",
+  "next_refresh_at": "2026-12-10T06:01:01.632431+00:00",
   "entries": [
+    {
+      "title": "ECAS叶德仁：从买卖博弈走向价值共生，结构性分化下的供应链重塑",
+      "url": "https://www.esmchina.com/news/14918.html",
+      "published_at": null,
+      "summary": "“产业周期虽有起伏，但电子信息产业长期向上的趋势没有改变。”中国信息产业商会电子元器件应用与供应链分会ECAS副主任，深圳市天河星供应链有限公司董事长叶德仁在2026全球电子元器件与供应链领袖峰会上指出，“唯有在不确定性中锚定确定性，在分化中寻找共生之道，方能在新的周期里行稳致远。”",
+      "author": null
+    },
+    {
+      "title": "智启“芯”途，洞见新局 国际集成电路展览会暨研讨会（IIC Shenzhen 2026）盛大开幕 “全球电子成就奖”隆重揭晓",
+      "url": "https://www.esmchina.com/news/14916.html",
+      "published_at": null,
+      "summary": "为期两天的IIC Shenzhen 2026涵盖年度创新产品展示、技术交流、高端产业峰会及专业主题论坛等多元活动，汇聚全球智慧，共探AI渗透之下电子产业的发展路径与增长空间。",
+      "author": null
+    },
     {
       "title": "基于物理产品的数字资产，国创基础资源库加速产业价值释放",
       "url": "https://www.esmchina.com/news/14915.html",
@@ -164,20 +178,6 @@
       "url": "https://www.esmchina.com/news/14896.html",
       "published_at": null,
       "summary": "意法半导体（ST）近日宣布，已与葡萄牙光子技术企业PICadvanced签署收购协议，预计 2026年底前完成相关事宜。",
-      "author": null
-    },
-    {
-      "title": "Q3人形机器人出货量突破1.6万台，服务场景接棒成为增长主引擎",
-      "url": "https://www.esmchina.com/news/14895.html",
-      "published_at": null,
-      "summary": "从集中度看，前五大供应商合计占据全球出货量的85%。",
-      "author": null
-    },
-    {
-      "title": "长江存储NAND闪存出货量稳居全球第三，反超铠侠",
-      "url": "https://www.esmchina.com/news/14894.html",
-      "published_at": null,
-      "summary": "长江存储（YMTC）连续两个季度位居NAND闪存比特出货量第三，市场份额为16%，较去年同期提升近4个百分点。",
       "author": null
     }
   ],
