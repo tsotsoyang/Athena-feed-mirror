@@ -2,9 +2,23 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-10T05:31:01.632431+00:00",
-  "next_refresh_at": "2026-12-10T06:01:01.632431+00:00",
+  "fetched_at": "2026-12-10T22:01:38.103654+00:00",
+  "next_refresh_at": "2026-12-10T22:31:38.103654+00:00",
   "entries": [
+    {
+      "title": "聚链成势，韧性共生 国际集成电路展览会暨研讨会（IIC Shenzhen 2026）圆满落幕 “全球电子元器件分销商卓越表现奖”隆重揭晓",
+      "url": "https://www.esmchina.com/news/14920.html",
+      "published_at": null,
+      "summary": "本届盛会汇聚全球优秀展商，轮番呈现多场高质量主题活动，从AI渗透下的产业趋势研判，到供应链韧性重构与电源技术的工程落地，为半导体产业的国际合作与创新发展注入新动能，吸引了来自世界各地的专业观众踊跃参与。",
+      "author": null
+    },
+    {
+      "title": "“芯片可比价，但品牌终将被选择”，联创杰吴军谈品牌数字资产",
+      "url": "https://www.esmchina.com/news/14919.html",
+      "published_at": null,
+      "summary": "在日前举办的IIC Shenzhen 2026全球分销与供应链领袖峰会上，深圳市联创杰科技有限公司（UniBetter）创始人吴军以自身十余年品宣实践为蓝本，系统阐述了一家元器件增值分销商如何从零搭建品牌数字资产，将线上投入转化为可复用、可沉淀的长期竞争力。",
+      "author": null
+    },
     {
       "title": "ECAS叶德仁：从买卖博弈走向价值共生，结构性分化下的供应链重塑",
       "url": "https://www.esmchina.com/news/14918.html",
@@ -164,20 +178,6 @@
       "url": "https://www.esmchina.com/news/14898.html",
       "published_at": null,
       "summary": "5.8GHz / 10.525GHz / 24GHz / 60GHz",
-      "author": null
-    },
-    {
-      "title": "AI光互连需求驱动，长电科技发布XDIPE™光电集成封装平台",
-      "url": "https://www.esmchina.com/news/14897.html",
-      "published_at": null,
-      "summary": "2026年12月3日，长电科技（JCET）在香港科学园举行的2026先进封装开发者大会（APDC 2026）上正式发布全场景光电集成封装平台XDIPE™。这是继2021年推出算力集成平台XDFOI®之后，长电科技在先进封装领域发布的第二个技术平台，公司的封装技术版图由此从电子系统集成延伸至光电子系统集成。",
-      "author": null
-    },
-    {
-      "title": "收购PICadvanced，ST发力硅光",
-      "url": "https://www.esmchina.com/news/14896.html",
-      "published_at": null,
-      "summary": "意法半导体（ST）近日宣布，已与葡萄牙光子技术企业PICadvanced签署收购协议，预计 2026年底前完成相关事宜。",
       "author": null
     }
   ],

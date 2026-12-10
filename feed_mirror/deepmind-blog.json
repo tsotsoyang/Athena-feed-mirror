@@ -2,9 +2,23 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-10T05:30:50.570984+00:00",
-  "next_refresh_at": "2026-12-10T06:00:50.570984+00:00",
+  "fetched_at": "2026-12-10T22:01:27.807189+00:00",
+  "next_refresh_at": "2026-12-10T22:31:27.807189+00:00",
   "entries": [
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "summary": "",
+      "author": null
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published_at": "2026-12-10T13:59:25+00:00",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "author": null
+    },
     {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -163,20 +177,6 @@
       "title": "Developing Gemini 4 Argon responsibly and safely",
       "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
       "published_at": "2026-10-13T19:43:07+00:00",
-      "summary": "",
-      "author": null
-    },
-    {
-      "title": "Gemini 4 Argon for Robotics",
-      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "published_at": "2026-10-13T16:01:58+00:00",
-      "summary": "",
-      "author": null
-    },
-    {
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "published_at": "2026-10-13T16:01:52+00:00",
       "summary": "",
       "author": null
     }

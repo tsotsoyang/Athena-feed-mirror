@@ -2,8 +2,8 @@
   "source": "mistral-news",
   "name": "Mistral AI News",
   "feed_url": "https://mistral.ai/rss.xml",
-  "fetched_at": "2026-12-10T05:30:46.639087+00:00",
-  "next_refresh_at": "2026-12-10T06:00:46.639087+00:00",
+  "fetched_at": "2026-12-10T22:01:23.522806+00:00",
+  "next_refresh_at": "2026-12-10T22:31:23.522806+00:00",
   "entries": [
     {
       "title": "Introducing Mistral Crash Dynamics.",
