@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-10T22:01:27.807189+00:00",
-  "next_refresh_at": "2026-12-10T22:31:27.807189+00:00",
+  "fetched_at": "2026-12-11T11:41:09.681913+00:00",
+  "next_refresh_at": "2026-12-11T12:11:09.681913+00:00",
   "entries": [
     {
       "title": "Accurate, robust transcription for real-world audio",

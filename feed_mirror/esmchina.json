@@ -2,9 +2,51 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-10T22:01:38.103654+00:00",
-  "next_refresh_at": "2026-12-10T22:31:38.103654+00:00",
+  "fetched_at": "2026-12-11T11:41:21.559546+00:00",
+  "next_refresh_at": "2026-12-11T12:11:21.559546+00:00",
   "entries": [
+    {
+      "title": "不在“大脑”在“指尖”，ADI如何破解人形机器人量产难题",
+      "url": "https://www.esmchina.com/news/14925.html",
+      "published_at": null,
+      "summary": "当行业的目光普遍停留在人形机器人的&amp;quot;大脑&amp;quot;时，ADI把重点放在了末端的那双灵巧手上，而制约量产的瓶颈，恰恰也在那里。",
+      "author": null
+    },
+    {
+      "title": "从“出海”到“深耕”，本土电子元器件分销的第二次跨越",
+      "url": "https://www.esmchina.com/news/14924.html",
+      "published_at": null,
+      "summary": "2026年12月10日，在IIC Shenzhen 2026“全球分销与供应链领袖峰会”上午场的圆桌环节，围绕《出海观察：Electronica 2026及对本土分销的启示》的主题，三位一线分销市场的亲历者试着给出了答案。",
+      "author": null
+    },
+    {
+      "title": "三个月估值近三倍，DeepSeek拟以2500亿美元估值冲刺科创板",
+      "url": "https://www.esmchina.com/news/14923.html",
+      "published_at": null,
+      "summary": "公司尚未披露相关财务细节，消息人士透露，DeepSeek计划将IPO募集资金投入研发、强化技术基础设施以及扩充人员规模。",
+      "author": null
+    },
+    {
+      "title": "当AI进入物理世界，Cadence用“工程确定性”回应可信落地",
+      "url": "https://www.esmchina.com/news/14917.html",
+      "published_at": null,
+      "summary": "在深圳举行的IIC Shenzhen 2026全球CEO领袖峰会上，Cadence中国区物理系统仿真技术支持负责人夏卫华给出了他的框架。他把这一进程拆成数字智能、物理智能、系统智能三段：大模型负责理解与生成，具身系统负责感知与行动，而真正决定成败的，是芯片、电子与机械能否作为一个系统协同工作。",
+      "author": null
+    },
+    {
+      "title": "SK海力士考虑在马来西亚建后道基地，规划占地33万平方米，目标2028年投产",
+      "url": "https://www.esmchina.com/news/14922.html",
+      "published_at": null,
+      "summary": "SK海力士考虑把后道工厂建到马来西亚",
+      "author": null
+    },
+    {
+      "title": "博通全年营收首破千亿美元：AI芯片单季增245%，明年AI收入指引上调至1250亿美元",
+      "url": "https://www.esmchina.com/news/14921.html",
+      "published_at": null,
+      "summary": "全年维度，博通2026财年营收1065.31亿美元，同比增长67%，首次突破千亿美元关口。",
+      "author": null
+    },
     {
       "title": "聚链成势，韧性共生 国际集成电路展览会暨研讨会（IIC Shenzhen 2026）圆满落幕 “全球电子元器件分销商卓越表现奖”隆重揭晓",
       "url": "https://www.esmchina.com/news/14920.html",
@@ -136,48 +178,6 @@
       "url": "https://www.esmchina.com/news/14901.html",
       "published_at": null,
       "summary": "跨界“追光”背后：溢价、商誉与资金压力并存。",
-      "author": null
-    },
-    {
-      "title": "“见一次特朗普加一千亿”？魏哲家一句玩笑，道破台积电赴美投资真相",
-      "url": "https://www.esmchina.com/news/14902.html",
-      "published_at": null,
-      "summary": "当地时间12月4日，台积电位于美国亚利桑那州凤凰城园区的第五座晶圆厂（P5）正式破土动工。台积电董事长魏哲家在随后的致辞中半开玩笑地调侃道：“每次与特朗普见面，台积电都要追加1000亿美元投资。”",
-      "author": null
-    },
-    {
-      "title": "美光宣布退出移动NAND市场",
-      "url": "https://www.esmchina.com/news/14900.html",
-      "published_at": null,
-      "summary": "美光（Micron）董事长兼首席执行官桑杰·梅赫罗特拉（Sanjay Mehrotra）日前在参加第30届瑞银（UBS）全球科技与AI大会时表示，公司已基本退出移动NAND闪存市场，将核心产能全面转向数据中心SSD与AI存储。",
-      "author": null
-    },
-    {
-      "title": "SK海力士24GB LPDDR5X明年停产：官方称可按需复产，市场判断短期难回",
-      "url": "https://www.esmchina.com/news/14899.html",
-      "published_at": null,
-      "summary": "内存一涨价，旗舰顶配先消失",
-      "author": null
-    },
-    {
-      "title": "2026服务器CPU份额，Arm真的超x86了？",
-      "url": "https://www.esmchina.com/news/14887.html",
-      "published_at": null,
-      "summary": "在数据中心CPU市场，Mercury说Arm的份额20%，IDC给48%，Counterpoint给25%。到底怎么回事？",
-      "author": null
-    },
-    {
-      "title": "Intel的桌面CPU份额回升，但盘子小了23.5%",
-      "url": "https://www.esmchina.com/news/14886.html",
-      "published_at": null,
-      "summary": "份额回到70.1%，同期桌面盘子缩了23.5%。Intel赢回了市场，但市场可没有更好...",
-      "author": null
-    },
-    {
-      "title": "多频段雷达感知解决方案",
-      "url": "https://www.esmchina.com/news/14898.html",
-      "published_at": null,
-      "summary": "5.8GHz / 10.525GHz / 24GHz / 60GHz",
       "author": null
     }
   ],
