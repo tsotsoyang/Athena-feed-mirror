@@ -2,8 +2,8 @@
   "source": "xai-news",
   "name": "xAI News",
   "feed_url": "https://x-ai.translate.goog/news?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=en",
-  "fetched_at": "2026-12-11T11:41:09.499875+00:00",
-  "next_refresh_at": "2026-12-11T12:11:09.499875+00:00",
+  "fetched_at": "2026-12-12T05:15:23.962525+00:00",
+  "next_refresh_at": "2026-12-12T05:45:23.962525+00:00",
   "entries": [],
   "errors": [
     {

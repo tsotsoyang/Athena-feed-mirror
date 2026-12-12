@@ -2,9 +2,16 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-11T11:41:09.681913+00:00",
-  "next_refresh_at": "2026-12-11T12:11:09.681913+00:00",
+  "fetched_at": "2026-12-12T05:15:23.388432+00:00",
+  "next_refresh_at": "2026-12-12T05:45:23.388432+00:00",
   "entries": [
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "author": null
+    },
     {
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -171,13 +178,6 @@
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
       "published_at": "2026-10-14T02:00:14+00:00",
       "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
-      "author": null
-    },
-    {
-      "title": "Developing Gemini 4 Argon responsibly and safely",
-      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "published_at": "2026-10-13T19:43:07+00:00",
-      "summary": "",
       "author": null
     }
   ],

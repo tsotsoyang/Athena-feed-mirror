@@ -2,8 +2,8 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-11T11:41:03.509094+00:00",
-  "next_refresh_at": "2026-12-11T12:11:03.509094+00:00",
+  "fetched_at": "2026-12-12T05:15:12.589890+00:00",
+  "next_refresh_at": "2026-12-12T05:45:12.589890+00:00",
   "entries": [
     {
       "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
