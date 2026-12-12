@@ -2,9 +2,16 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-12T05:15:32.693138+00:00",
-  "next_refresh_at": "2026-12-12T05:45:32.693138+00:00",
+  "fetched_at": "2026-12-12T20:57:22.429868+00:00",
+  "next_refresh_at": "2026-12-12T21:27:22.429868+00:00",
   "entries": [
+    {
+      "title": "还有60%电量，机器人却“腿软”？揭开具身机器人的电池真相",
+      "url": "https://www.esmchina.com/news/14926.html",
+      "published_at": null,
+      "summary": "具身机器人电池的技术路线正从电芯形态、电压平台、补能架构、成本曲线与供应链格局五个维度同步发力。",
+      "author": null
+    },
     {
       "title": "不在“大脑”在“指尖”，ADI如何破解人形机器人量产难题",
       "url": "https://www.esmchina.com/news/14925.html",
@@ -171,13 +178,6 @@
       "url": "https://www.esmchina.com/news/14903.html",
       "published_at": null,
       "summary": "许可没批，Solidigm纽约450亿美元的厂黄了",
-      "author": null
-    },
-    {
-      "title": "84.29亿现金“追光”：豪威集团跨界收购镭芯光电，同日收到上交所问询函",
-      "url": "https://www.esmchina.com/news/14901.html",
-      "published_at": null,
-      "summary": "跨界“追光”背后：溢价、商誉与资金压力并存。",
       "author": null
     }
   ],
