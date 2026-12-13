@@ -2,9 +2,16 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-12T20:57:04.009355+00:00",
-  "next_refresh_at": "2026-12-12T21:27:04.009355+00:00",
+  "fetched_at": "2026-12-13T09:00:22.389571+00:00",
+  "next_refresh_at": "2026-12-13T09:30:22.389571+00:00",
   "entries": [
+    {
+      "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
+      "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
+      "published_at": "2026-12-12T23:30:00+00:00",
+      "summary": "▪ Recognized for product competitiveness, vision, leadership, and market performance ▪ Expands HBM technology leadership across AI memory portfolio and achieves record-high earnings ▪ Prepares for future growth through next-generation memory R&#38;D, global partnerships, and domestic and overseas fab expansion",
+      "author": "SK hynix"
+    },
     {
       "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
       "url": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
@@ -67,13 +74,6 @@
       "published_at": "2026-12-10T00:00:57+00:00",
       "summary": "AI doesn’t wait. The foundations of every industry are already cracking. This isn’t a story about one sector. Manufacturing. Finance. Healthcare. Data centers. The entire industrial order is being rebuilt around AI — and it’s happening now. Knowing about AI",
       "author": "Professor Kyusang Lee and Dr. Byungjoon Bae, University of Virginia (UVA)"
-    },
-    {
-      "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-      "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-12/",
-      "published_at": "2026-11-20T07:38:41+00:00",
-      "summary": "▲ The company introduction section, presenting SK hynix’s history and vision along with its HBM development journey and latest product status",
-      "author": "SK hynix"
     }
   ],
   "errors": []

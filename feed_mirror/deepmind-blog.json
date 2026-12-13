@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-12T20:57:13.171157+00:00",
-  "next_refresh_at": "2026-12-12T21:27:13.171157+00:00",
+  "fetched_at": "2026-12-13T09:00:30.513426+00:00",
+  "next_refresh_at": "2026-12-13T09:30:30.513426+00:00",
   "entries": [
     {
       "title": "Easing power grid congestion",
