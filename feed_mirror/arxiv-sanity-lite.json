@@ -2,8 +2,8 @@
   "source": "arxiv-sanity-lite",
   "name": "ArXiv-sanity Lite (top recent)",
   "feed_url": "https://arxiv-sanity-lite.com/rss",
-  "fetched_at": "2026-12-13T09:00:22.340862+00:00",
-  "next_refresh_at": "2026-12-13T09:30:22.340862+00:00",
+  "fetched_at": "2026-12-14T01:14:15.738372+00:00",
+  "next_refresh_at": "2026-12-14T01:44:15.738372+00:00",
   "entries": [],
   "errors": [
     {
