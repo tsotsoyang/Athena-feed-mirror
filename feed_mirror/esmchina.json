@@ -2,9 +2,44 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-14T01:14:33.506236+00:00",
-  "next_refresh_at": "2026-12-14T01:44:33.506236+00:00",
+  "fetched_at": "2026-12-14T16:06:30.467432+00:00",
+  "next_refresh_at": "2026-12-14T16:36:30.467432+00:00",
   "entries": [
+    {
+      "title": "“区域化”与“垂直专精”之下，分销行业的结构性机会在哪里？",
+      "url": "https://www.esmchina.com/news/14931.html",
+      "published_at": null,
+      "summary": "2026年12月10日，IIC Shenzhen 2026“分销与供应链领袖峰会”下午圆桌，主题是《“区域化”与“垂直专精”：结构性机会在哪里？》。",
+      "author": null
+    },
+    {
+      "title": "法拉第未来退出造车：12年投入近40亿美元，仅交付约20辆车",
+      "url": "https://www.esmchina.com/news/14930.html",
+      "published_at": null,
+      "summary": "法拉第未来自2014年开启造车计划，至今已有12年。据公开记录，其累计交付整车约20辆，其中FF91累计交付17辆。",
+      "author": null
+    },
+    {
+      "title": "刘明院士获2026年度伊贝尔斯奖，中国半导体实现重大突破",
+      "url": "https://www.esmchina.com/news/14929.html",
+      "published_at": null,
+      "summary": "复旦大学集成电路与微纳电子创新学院院长刘明院士日前获得由国际电气与电子工程师协会（IEEE）电子器件学会（Electron Devices Society）颁发的2026年度伊贝尔斯奖（J.J. Ebers Award），由此成为该奖项历史上第二位女性得主，也是首位获此殊荣的中国大陆学者。",
+      "author": null
+    },
+    {
+      "title": "算力撞墙之后，稀疏计算能走多远？墨芯郭威俊谈国产芯片的架构突围",
+      "url": "https://www.esmchina.com/news/14928.html",
+      "published_at": null,
+      "summary": "2026年12月9日，在IIC SZ全球CEO领袖峰会上，墨芯人工智能副总裁郭威俊给出的答案是稀疏计算。在他看来，稀疏不只是模型压缩技巧，而是国产AI芯片绕开制程约束、重新定义算力能效的架构路径。",
+      "author": null
+    },
+    {
+      "title": "超越分销，生态赋能：安富利融合全球与本土资源，链接产业生态",
+      "url": "https://www.esmchina.com/news/14927.html",
+      "published_at": null,
+      "summary": "谈及为何能在风云变幻的电子行业保持稳健运营，张蔚将原因归结为“全球运营，本地决策”的理念。",
+      "author": null
+    },
     {
       "title": "还有60%电量，机器人却“腿软”？揭开具身机器人的电池真相",
       "url": "https://www.esmchina.com/news/14926.html",
@@ -143,41 +178,6 @@
       "url": "https://www.esmchina.com/news/14907.html",
       "published_at": null,
       "summary": "三星在2026年第三季度继续保持全球最大高端电视品牌的地位，出货量同比增长49%。",
-      "author": null
-    },
-    {
-      "title": "ST人形机器人策略：不做“大脑”，聚焦“小脑”与末端控制",
-      "url": "https://www.esmchina.com/news/14906.html",
-      "published_at": null,
-      "summary": "ST不制造也不销售机器人，只以半导体系统方案切入人形机器人领域。",
-      "author": null
-    },
-    {
-      "title": "传SK海力士正研究给HBM基底芯片加算力",
-      "url": "https://www.esmchina.com/news/14905.html",
-      "published_at": null,
-      "summary": "存内计算，卷到HBM了",
-      "author": null
-    },
-    {
-      "title": "AI玩偶触摸交互|矽海2026触摸核心解决方案",
-      "url": "https://www.esmchina.com/news/14904.html",
-      "published_at": null,
-      "summary": "从头部轻触到侧面抚摸，触摸交互让AI玩偶能够根据用户的接触做出回应。矽海面向毛绒及硅胶覆盖结构下的触摸检测需求，采用AS9078Q触摸控制芯片与分区式薄膜FPC模组相结合的方案，通过四区感应、柔性贴合和软件事件判断，为语音、灯光及动作反馈提供触摸输入。",
-      "author": null
-    },
-    {
-      "title": "玻璃基板的量产，集体跳票了",
-      "url": "https://www.esmchina.com/news/14888.html",
-      "published_at": null,
-      "summary": "2023年公布的玻璃基板，至今没有一款商用产品用上它。多家厂商在同一年推迟了量产时间表。",
-      "author": null
-    },
-    {
-      "title": "美制设备输华许可未批，Solidigm放弃450亿美元NAND建厂计划",
-      "url": "https://www.esmchina.com/news/14903.html",
-      "published_at": null,
-      "summary": "许可没批，Solidigm纽约450亿美元的厂黄了",
       "author": null
     }
   ],

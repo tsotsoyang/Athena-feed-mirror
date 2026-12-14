@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-14T01:14:17.767135+00:00",
-  "next_refresh_at": "2026-12-14T01:44:17.767135+00:00",
+  "fetched_at": "2026-12-14T16:06:16.114944+00:00",
+  "next_refresh_at": "2026-12-14T16:36:16.114944+00:00",
   "entries": [
     {
       "title": "Introducing GPT‑6.3 Astra",
