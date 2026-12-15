@@ -2,9 +2,44 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-14T16:06:30.467432+00:00",
-  "next_refresh_at": "2026-12-14T16:36:30.467432+00:00",
+  "fetched_at": "2026-12-15T12:55:26.665947+00:00",
+  "next_refresh_at": "2026-12-15T13:25:26.665947+00:00",
   "entries": [
+    {
+      "title": "亚马逊获364天、Meta获90天：英伟达放宽账期，绑定超大规模云厂商",
+      "url": "https://www.esmchina.com/news/14937.html",
+      "published_at": null,
+      "summary": "从今年1月底至10月底，英伟达应收账款规模翻逾一倍，销售未收款天数（DSO，即应收账款周转天数）从51天上升至64天。",
+      "author": null
+    },
+    {
+      "title": "功率与感知协同，半导体技术驱动人形机器人产业化落地",
+      "url": "https://www.esmchina.com/news/14936.html",
+      "published_at": null,
+      "summary": "“英飞凌并不试图去定义人形机器人产品形态，核心目标是赋能整机厂商，加速产业化进程。”英飞凌科技消费、计算与通讯业务大中华区市场总监曾伟权表示，除运动控制之外，灵巧操作、网络安全、功耗管控、环境感知等能力需要同步补齐，才能推动人形机器人产品走向成熟。",
+      "author": null
+    },
+    {
+      "title": "AI、分化与出海：电子元器件分销的换轨之年",
+      "url": "https://www.esmchina.com/news/14935.html",
+      "published_at": null,
+      "summary": "2026年行业挑战更趋复杂，“局部极度短缺”与“局部库存过剩”在同一供应链上交织上演，地缘政治演进与全球制造版图重构正迫使分销网络深度重组。在此背景下，供应链竞争逻辑已经从单纯比拼降本增效与现货周转，全面转向韧性、敏捷与可持续进化。",
+      "author": null
+    },
+    {
+      "title": "九年造车终退场：恒大汽车正式摘牌，负债327亿仅剩7名员工",
+      "url": "https://www.esmchina.com/news/14934.html",
+      "published_at": null,
+      "summary": "2021年，恒大汽车财务危机开始爆发。",
+      "author": null
+    },
+    {
+      "title": "预计2027至2028年硅片需求较旺盛，AI需求外溢至功率器件",
+      "url": "https://www.esmchina.com/news/14933.html",
+      "published_at": null,
+      "summary": "预计2027至2028年硅片需求较旺盛",
+      "author": null
+    },
     {
       "title": "“区域化”与“垂直专精”之下，分销行业的结构性机会在哪里？",
       "url": "https://www.esmchina.com/news/14931.html",
@@ -143,41 +178,6 @@
       "url": "https://www.esmchina.com/news/14912.html",
       "published_at": null,
       "summary": "145亿美元！三星史上最大收购",
-      "author": null
-    },
-    {
-      "title": "年营收超250亿美元，亚马逊公布自研芯片最新进展",
-      "url": "https://www.esmchina.com/news/14911.html",
-      "published_at": null,
-      "summary": "在2026亚马逊云科技re:Invent全球大会上，亚马逊公布了其三大自研芯片家族的最新进展。",
-      "author": null
-    },
-    {
-      "title": "特斯拉SpaceX合并黄了！3.4万亿梦碎",
-      "url": "https://www.esmchina.com/news/14910.html",
-      "published_at": null,
-      "summary": "12月7日，特斯拉与太空探索技术公司（SpaceX）分别向美国证券交易委员会（SEC）提交文件，正式宣布终止潜在的业务合并谈判，双方为此设立的特别委员会同步解散。",
-      "author": null
-    },
-    {
-      "title": "存储强周期下，三星意欲退出SiC/GaN市场",
-      "url": "https://www.esmchina.com/news/14909.html",
-      "published_at": null,
-      "summary": "综合多方产业链信息核实，三星目前对碳化硅（SiC）与氮化镓（GaN）业务进行了战略性调整，放缓了下一代功率半导体的商业化推进步伐。",
-      "author": null
-    },
-    {
-      "title": "英伟达、微软、OpenAI与Notion联署互操作公开信：智能体上下文可跨工具携带，对话记忆仍可留本地",
-      "url": "https://www.esmchina.com/news/14908.html",
-      "published_at": null,
-      "summary": "英伟达、微软、OpenAI与Notion联署互操作公开信",
-      "author": null
-    },
-    {
-      "title": "全球高端电视Q3出货量增31%：三星走量、LG走价",
-      "url": "https://www.esmchina.com/news/14907.html",
-      "published_at": null,
-      "summary": "三星在2026年第三季度继续保持全球最大高端电视品牌的地位，出货量同比增长49%。",
       "author": null
     }
   ],

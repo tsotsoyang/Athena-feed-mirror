@@ -2,9 +2,58 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-14T16:06:13.806952+00:00",
-  "next_refresh_at": "2026-12-14T16:36:13.806952+00:00",
+  "fetched_at": "2026-12-15T12:55:06.499685+00:00",
+  "next_refresh_at": "2026-12-15T13:25:06.499685+00:00",
   "entries": [
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/",
+      "published_at": "2026-12-15T05:24:38+00:00",
+      "summary": "▲ AI memory platform and future expansion",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-05/",
+      "published_at": "2026-12-15T05:23:11+00:00",
+      "summary": "▲ Benefits of design-technology co-optimization (DTCO)",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-04/",
+      "published_at": "2026-12-15T05:22:10+00:00",
+      "summary": "▲ Evolution of peripheral circuit technology",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-03/",
+      "published_at": "2026-12-15T05:20:52+00:00",
+      "summary": "▲ Separate cell and peripheral fabrication with wafer bonding",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-02/",
+      "published_at": "2026-12-15T05:18:58+00:00",
+      "summary": "▲ SK hynix Vice President Yunik Son delivers the plenary keynote address, “Driving AI Memory Innovation: From Device Technology to AI Memory Platform,” at IEDM 2026",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-01/",
+      "published_at": "2026-12-15T05:17:51+00:00",
+      "summary": "▲ Yunik Son outlines SK hynix’s mid- to long-term technology strategy and vision centered on an integrated AI memory platform during her plenary keynote at IEDM 2026",
+      "author": "SK hynix"
+    },
+    {
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
+      "published_at": "2026-12-15T05:00:05+00:00",
+      "summary": "▪ SK hynix Vice President Yunik Son selected as a plenary keynote speaker at IEDM 2026, one of the world’s premier conferences on semiconductor devices ▪ SK hynix presented 12 papers, ranging from the keynote address to technical sessions, outlining",
+      "author": "SK hynix"
+    },
     {
       "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
       "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
@@ -25,55 +74,6 @@
       "published_at": "2026-12-10T01:10:05+00:00",
       "summary": "▲ LPDDR5X, used as working memory in on-site devices with limited power and space",
       "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-6/",
-      "published_at": "2026-12-10T01:07:01+00:00",
-      "summary": "▲ DDR5 RDIMM, used as working memory in central data centers and regional servers",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-5/",
-      "published_at": "2026-12-10T01:04:07+00:00",
-      "summary": "▲ HBM4, used to supply data to accelerators in AI servers",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-4/",
-      "published_at": "2026-12-10T01:02:14+00:00",
-      "summary": "▲ As power and space constraints become more stringent closer to on-site devices, each location requires an appropriate combination of memory technologies.",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-3/",
-      "published_at": "2026-12-10T01:00:11+00:00",
-      "summary": "▲ On-device inference requires memory to meet task-specific response deadlines, while model training demands high throughput. The two processes are connected through selected records from real-world operation and updated model weights.",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-2/",
-      "published_at": "2026-12-10T00:57:16+00:00",
-      "summary": "▲ Physical AI relies on different types of sensor data and operates within different response-time constraints at each stage of decision-making.",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-1/",
-      "published_at": "2026-12-10T00:50:18+00:00",
-      "summary": "▲ Physical AI overlaps conceptually with embodied AI and cyber-physical systems, while edge AI intersects with these concepts depending on where computation takes place.",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4/",
-      "published_at": "2026-12-10T00:00:57+00:00",
-      "summary": "AI doesn’t wait. The foundations of every industry are already cracking. This isn’t a story about one sector. Manufacturing. Finance. Healthcare. Data centers. The entire industrial order is being rebuilt around AI — and it’s happening now. Knowing about AI",
-      "author": "Professor Kyusang Lee and Dr. Byungjoon Bae, University of Virginia (UVA)"
     }
   ],
   "errors": []
