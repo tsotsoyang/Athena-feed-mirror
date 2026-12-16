@@ -2,8 +2,8 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-16T17:28:21.287933+00:00",
-  "next_refresh_at": "2026-12-16T17:58:21.287933+00:00",
+  "fetched_at": "2026-12-16T23:30:41.104342+00:00",
+  "next_refresh_at": "2026-12-17T00:00:41.104342+00:00",
   "entries": [
     {
       "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
