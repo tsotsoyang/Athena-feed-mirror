@@ -2,9 +2,30 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-16T06:20:42.857418+00:00",
-  "next_refresh_at": "2026-12-16T06:50:42.857418+00:00",
+  "fetched_at": "2026-12-16T17:28:39.271936+00:00",
+  "next_refresh_at": "2026-12-16T17:58:39.271936+00:00",
   "entries": [
+    {
+      "title": "合规AI芯片也断供？英伟达暂停多款产品对华交付",
+      "url": "https://www.esmchina.com/news/14947.html",
+      "published_at": null,
+      "summary": "这一举动被认为与近期针对公司CEO黄仁勋的多项调查有关。",
+      "author": null
+    },
+    {
+      "title": "【现场抽奖】 PCB 材料介电常数测量实战解析",
+      "url": "https://www.eet-china.com/ee-live/entry/Keysight_20270107.html?source=pop",
+      "published_at": null,
+      "summary": "现场参会将有机会获得是德科技公司提供的抽奖礼品：欧姆龙血压计TF18、HD3组装玩具、七素炫彩指甲刀套装、K,S几何计数无绳跳绳、芒米定制雨伞Z3031、IPAD平板包、10周年冰箱贴、又见物美福字多用收纳包、定制积木、睿量磁吸无线充电器，数量众多。",
+      "author": null
+    },
+    {
+      "title": "三份立案告知书同日送达：协鑫系朱共山与两家A股公司被证监会立案",
+      "url": "https://www.esmchina.com/news/14945.html",
+      "published_at": null,
+      "summary": "两家公司措辞不同：一家称与己无关，一家称尚无结论。",
+      "author": null
+    },
     {
       "title": "特朗普：美方愿意扩大对华芯片出口",
       "url": "https://www.esmchina.com/news/14944.html",
@@ -157,27 +178,6 @@
       "url": "https://www.esmchina.com/news/14922.html",
       "published_at": null,
       "summary": "SK海力士考虑把后道工厂建到马来西亚",
-      "author": null
-    },
-    {
-      "title": "博通全年营收首破千亿美元：AI芯片单季增245%，明年AI收入指引上调至1250亿美元",
-      "url": "https://www.esmchina.com/news/14921.html",
-      "published_at": null,
-      "summary": "全年维度，博通2026财年营收1065.31亿美元，同比增长67%，首次突破千亿美元关口。",
-      "author": null
-    },
-    {
-      "title": "聚链成势，韧性共生 国际集成电路展览会暨研讨会（IIC Shenzhen 2026）圆满落幕 “全球电子元器件分销商卓越表现奖”隆重揭晓",
-      "url": "https://www.esmchina.com/news/14920.html",
-      "published_at": null,
-      "summary": "本届盛会汇聚全球优秀展商，轮番呈现多场高质量主题活动，从AI渗透下的产业趋势研判，到供应链韧性重构与电源技术的工程落地，为半导体产业的国际合作与创新发展注入新动能，吸引了来自世界各地的专业观众踊跃参与。",
-      "author": null
-    },
-    {
-      "title": "“芯片可比价，但品牌终将被选择”，联创杰吴军谈品牌数字资产",
-      "url": "https://www.esmchina.com/news/14919.html",
-      "published_at": null,
-      "summary": "在日前举办的IIC Shenzhen 2026全球分销与供应链领袖峰会上，深圳市联创杰科技有限公司（UniBetter）创始人吴军以自身十余年品宣实践为蓝本，系统阐述了一家元器件增值分销商如何从零搭建品牌数字资产，将线上投入转化为可复用、可沉淀的长期竞争力。",
       "author": null
     }
   ],

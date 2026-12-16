@@ -2,9 +2,16 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-16T06:20:33.895648+00:00",
-  "next_refresh_at": "2026-12-16T06:50:33.895648+00:00",
+  "fetched_at": "2026-12-16T17:28:29.344777+00:00",
+  "next_refresh_at": "2026-12-16T17:58:29.344777+00:00",
   "entries": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "author": null
+    },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -171,13 +178,6 @@
       "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
       "published_at": "2026-10-28T17:00:58+00:00",
       "summary": "",
-      "author": null
-    },
-    {
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "published_at": "2026-10-27T16:01:38+00:00",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
       "author": null
     }
   ],
