@@ -2,9 +2,30 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-15T12:55:15.103531+00:00",
-  "next_refresh_at": "2026-12-15T13:25:15.103531+00:00",
+  "fetched_at": "2026-12-16T06:20:33.895648+00:00",
+  "next_refresh_at": "2026-12-16T06:50:33.895648+00:00",
   "entries": [
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "author": null
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "summary": "",
+      "author": null
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_at": "2026-12-15T09:55:26+00:00",
+      "summary": "",
+      "author": null
+    },
     {
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -157,27 +178,6 @@
       "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
       "published_at": "2026-10-27T16:01:38+00:00",
       "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "author": null
-    },
-    {
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "published_at": "2026-10-22T14:30:24+00:00",
-      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "author": null
-    },
-    {
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-      "published_at": "2026-10-15T16:08:03+00:00",
-      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-      "author": null
-    },
-    {
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "published_at": "2026-10-14T02:00:14+00:00",
-      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
       "author": null
     }
   ],
