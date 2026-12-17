@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-16T23:30:43.953702+00:00",
-  "next_refresh_at": "2026-12-17T00:00:43.953702+00:00",
+  "fetched_at": "2026-12-17T04:52:10.926589+00:00",
+  "next_refresh_at": "2026-12-17T05:22:10.926589+00:00",
   "entries": [
     {
       "title": "How Deutsche Telekom turns conversation into connection",

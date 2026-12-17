@@ -2,9 +2,51 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-16T23:30:59.660829+00:00",
-  "next_refresh_at": "2026-12-17T00:00:59.660829+00:00",
+  "fetched_at": "2026-12-17T04:52:27.589537+00:00",
+  "next_refresh_at": "2026-12-17T05:22:27.589537+00:00",
   "entries": [
+    {
+      "title": "85亿美元大单落地：苹果牵手美光，LPDDR5X首次在美国本土量产",
+      "url": "https://www.esmchina.com/news/14954.html",
+      "published_at": null,
+      "summary": "这标志着美国本土首次量产LPDDR5X内存，也是美国制造的最先进低功耗动态随机存取存储器（DRAM）。",
+      "author": null
+    },
+    {
+      "title": "长鑫存储，入股中兴通讯",
+      "url": "https://www.esmchina.com/news/14953.html",
+      "published_at": null,
+      "summary": "中兴通讯在港交所披露H股增发认购协议，长鑫存储旗下香港平台将作为战略投资者参与认购，成为国内存储与算力基础设施链条上一次标志性的资本牵手。",
+      "author": null
+    },
+    {
+      "title": "直播 | 工程测试实战解析：从基础测量到复杂测试",
+      "url": "https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/webinars/Tektronix_20270112.html&event=840&type=3&host=https://www.eet-china.com&source=popup",
+      "published_at": null,
+      "summary": "看直播，赢车载吸尘器、罗技键盘等好礼！测量方法、关键指标、工具选型与附件搭配，一次讲透。",
+      "author": null
+    },
+    {
+      "title": "抽开发板 | 瑞萨智慧健康系列线上直播",
+      "url": "https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/ee-live/entry/Renesas_20270106.html&event=845_846_847_848&type=7&host=https://www.eet-china.com&source=popu",
+      "published_at": null,
+      "summary": "报名即领百兆RA无线/边缘AI/端侧AI全栈资料包，含100+AI案例！四场直播，拆解家用监测、电机控制、端侧AI、智能交互开发难点",
+      "author": null
+    },
+    {
+      "title": "日本超4000万条手机定位信息泄露，涉及首相官邸、自卫队等设施",
+      "url": "https://www.esmchina.com/news/14950.html",
+      "published_at": null,
+      "summary": "国际电子商情讯，国家安全部12月16日发文表示：日经亚洲（Nikkei Asia）近期披露的一项调查显示，日本大量手机定位数据正在海外数据市场流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。",
+      "author": null
+    },
+    {
+      "title": "850亿日元买下一座停产面板厂：瑞萨计划把夏普龟山二厂改造成功率半导体基地",
+      "url": "https://www.esmchina.com/news/14949.html",
+      "published_at": null,
+      "summary": "移交完成后，瑞萨将对洁净室进行改造、导入半导体制造设备并完成相关质量认证，随后启动功率半导体量产。",
+      "author": null
+    },
     {
       "title": "合规AI芯片也断供？英伟达暂停多款产品对华交付",
       "url": "https://www.esmchina.com/news/14947.html",
@@ -136,48 +178,6 @@
       "url": "https://www.esmchina.com/news/14927.html",
       "published_at": null,
       "summary": "谈及为何能在风云变幻的电子行业保持稳健运营，张蔚将原因归结为“全球运营，本地决策”的理念。",
-      "author": null
-    },
-    {
-      "title": "还有60%电量，机器人却“腿软”？揭开具身机器人的电池真相",
-      "url": "https://www.esmchina.com/news/14926.html",
-      "published_at": null,
-      "summary": "具身机器人电池的技术路线正从电芯形态、电压平台、补能架构、成本曲线与供应链格局五个维度同步发力。",
-      "author": null
-    },
-    {
-      "title": "不在“大脑”在“指尖”，ADI如何破解人形机器人量产难题",
-      "url": "https://www.esmchina.com/news/14925.html",
-      "published_at": null,
-      "summary": "当行业的目光普遍停留在人形机器人的&amp;quot;大脑&amp;quot;时，ADI把重点放在了末端的那双灵巧手上，而制约量产的瓶颈，恰恰也在那里。",
-      "author": null
-    },
-    {
-      "title": "从“出海”到“深耕”，本土电子元器件分销的第二次跨越",
-      "url": "https://www.esmchina.com/news/14924.html",
-      "published_at": null,
-      "summary": "2026年12月10日，在IIC Shenzhen 2026“全球分销与供应链领袖峰会”上午场的圆桌环节，围绕《出海观察：Electronica 2026及对本土分销的启示》的主题，三位一线分销市场的亲历者试着给出了答案。",
-      "author": null
-    },
-    {
-      "title": "三个月估值近三倍，DeepSeek拟以2500亿美元估值冲刺科创板",
-      "url": "https://www.esmchina.com/news/14923.html",
-      "published_at": null,
-      "summary": "公司尚未披露相关财务细节，消息人士透露，DeepSeek计划将IPO募集资金投入研发、强化技术基础设施以及扩充人员规模。",
-      "author": null
-    },
-    {
-      "title": "当AI进入物理世界，Cadence用“工程确定性”回应可信落地",
-      "url": "https://www.esmchina.com/news/14917.html",
-      "published_at": null,
-      "summary": "在深圳举行的IIC Shenzhen 2026全球CEO领袖峰会上，Cadence中国区物理系统仿真技术支持负责人夏卫华给出了他的框架。他把这一进程拆成数字智能、物理智能、系统智能三段：大模型负责理解与生成，具身系统负责感知与行动，而真正决定成败的，是芯片、电子与机械能否作为一个系统协同工作。",
-      "author": null
-    },
-    {
-      "title": "SK海力士考虑在马来西亚建后道基地，规划占地33万平方米，目标2028年投产",
-      "url": "https://www.esmchina.com/news/14922.html",
-      "published_at": null,
-      "summary": "SK海力士考虑把后道工厂建到马来西亚",
       "author": null
     }
   ],
