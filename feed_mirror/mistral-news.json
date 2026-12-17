@@ -2,9 +2,16 @@
   "source": "mistral-news",
   "name": "Mistral AI News",
   "feed_url": "https://mistral.ai/rss.xml",
-  "fetched_at": "2026-12-17T17:18:17.708750+00:00",
-  "next_refresh_at": "2026-12-17T17:48:17.708750+00:00",
+  "fetched_at": "2026-12-17T21:26:13.984341+00:00",
+  "next_refresh_at": "2026-12-17T21:56:13.984341+00:00",
   "entries": [
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "published_at": "2026-12-17T12:00:06+00:00",
+      "summary": "",
+      "author": null
+    },
     {
       "title": "Introducing Mistral Crash Dynamics.",
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
@@ -170,13 +177,6 @@
       "title": "Leanstral 1.5: Proof Abundance for All",
       "url": "https://mistral.ai/news/leanstral-1-5/",
       "published_at": "2026-07-02T13:55:54+00:00",
-      "summary": "",
-      "author": null
-    },
-    {
-      "title": "Bringing more control over your connectors",
-      "url": "https://mistral.ai/news/more-control-over-connectors/",
-      "published_at": "2026-06-24T12:00:30+00:00",
       "summary": "",
       "author": null
     }
