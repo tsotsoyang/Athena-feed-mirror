@@ -2,8 +2,8 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-17T11:27:59.209505+00:00",
-  "next_refresh_at": "2026-12-17T11:57:59.209505+00:00",
+  "fetched_at": "2026-12-17T17:18:13.461446+00:00",
+  "next_refresh_at": "2026-12-17T17:48:13.461446+00:00",
   "entries": [
     {
       "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",

@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-17T11:28:02.847168+00:00",
-  "next_refresh_at": "2026-12-17T11:58:02.847168+00:00",
+  "fetched_at": "2026-12-17T17:18:15.494948+00:00",
+  "next_refresh_at": "2026-12-17T17:48:15.494948+00:00",
   "entries": [
     {
       "title": "PerfectTed is making AI everyone’s advantage",
