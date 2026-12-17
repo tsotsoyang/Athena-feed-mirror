@@ -2,9 +2,16 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-17T04:52:27.589537+00:00",
-  "next_refresh_at": "2026-12-17T05:22:27.589537+00:00",
+  "fetched_at": "2026-12-17T11:28:33.982713+00:00",
+  "next_refresh_at": "2026-12-17T11:58:33.982713+00:00",
   "entries": [
+    {
+      "title": "功放过流与过压失效问题的应对与整改",
+      "url": "https://www.esmchina.com/news/14955.html",
+      "published_at": null,
+      "summary": "在音频功放与可靠性工程领域，梦想声科是深圳市梦想电子股份有限公司旗下专注于音频模组与整体解决方案的成员企业。",
+      "author": null
+    },
     {
       "title": "85亿美元大单落地：苹果牵手美光，LPDDR5X首次在美国本土量产",
       "url": "https://www.esmchina.com/news/14954.html",
@@ -104,7 +111,7 @@
       "author": null
     },
     {
-      "title": "十万卡！国产AI算力，今天跨过了这道坎",
+      "title": "十万卡超集群！国产AI算力，今天跨过了这道坎",
       "url": "https://www.esmchina.com/news/14938.html",
       "published_at": null,
       "summary": "在光合组织2026人工智能创新大会（HAIC 2026）上，海光信息、中科曙光集中发布芯片、互连、超节点、超集群一系列国产算力硬件与软件成果，完成从核心计算芯片到大规模集群系统的完整产品矩阵更新。",
@@ -171,13 +178,6 @@
       "url": "https://www.esmchina.com/news/14928.html",
       "published_at": null,
       "summary": "2026年12月9日，在IIC SZ全球CEO领袖峰会上，墨芯人工智能副总裁郭威俊给出的答案是稀疏计算。在他看来，稀疏不只是模型压缩技巧，而是国产AI芯片绕开制程约束、重新定义算力能效的架构路径。",
-      "author": null
-    },
-    {
-      "title": "超越分销，生态赋能：安富利融合全球与本土资源，链接产业生态",
-      "url": "https://www.esmchina.com/news/14927.html",
-      "published_at": null,
-      "summary": "谈及为何能在风云变幻的电子行业保持稳健运营，张蔚将原因归结为“全球运营，本地决策”的理念。",
       "author": null
     }
   ],

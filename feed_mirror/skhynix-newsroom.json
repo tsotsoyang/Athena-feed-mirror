@@ -2,9 +2,16 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-17T04:52:08.121642+00:00",
-  "next_refresh_at": "2026-12-17T05:22:08.121642+00:00",
+  "fetched_at": "2026-12-17T11:27:59.209505+00:00",
+  "next_refresh_at": "2026-12-17T11:57:59.209505+00:00",
   "entries": [
+    {
+      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
+      "published_at": "2026-12-17T05:00:12+00:00",
+      "summary": "▪ SK hynix-led global industry-academia research presented at IEDM 2026, a premier semiconductor conference ▪ Integrated STCO platform connects device-level physical characteristics with 16-Hi HBM stack and LLM serving system ▪ AOS 3D DRAM for premium services and AOS 3D",
+      "author": "SK hynix"
+    },
     {
       "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
       "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/",
@@ -66,13 +73,6 @@
       "url": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
       "published_at": "2026-12-10T01:11:54+00:00",
       "summary": "▲ 321-layer QLC NAND, used to store model files, training data, and operational records",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-7/",
-      "published_at": "2026-12-10T01:10:05+00:00",
-      "summary": "▲ LPDDR5X, used as working memory in on-site devices with limited power and space",
       "author": "SK hynix"
     }
   ],
