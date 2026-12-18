@@ -2,9 +2,30 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-18T00:54:13.526085+00:00",
-  "next_refresh_at": "2026-12-18T01:24:13.526085+00:00",
+  "fetched_at": "2026-12-18T06:17:06.742091+00:00",
+  "next_refresh_at": "2026-12-18T06:47:06.742091+00:00",
   "entries": [
+    {
+      "title": "晶存科技今日登陆港交所：半年营收120亿元，独立嵌入式存储厂商的周期样本",
+      "url": "https://www.esmchina.com/news/14959.html",
+      "published_at": null,
+      "summary": "又一家深圳存储企业今日上市",
+      "author": null
+    },
+    {
+      "title": "传阿里字节腾讯重谈存储长约，韩系采购量或下调",
+      "url": "https://www.esmchina.com/news/14958.html",
+      "published_at": null,
+      "summary": "DRAM现货跌了三成，长约还锁得住吗？",
+      "author": null
+    },
+    {
+      "title": "造存储能有多赚钱？美光日均净赚约5.2亿美元，同日抛出250亿美元建厂计划",
+      "url": "https://www.esmchina.com/news/14957.html",
+      "published_at": null,
+      "summary": "2027财年八成产能已被提前锁定。",
+      "author": null
+    },
     {
       "title": "功放过流与过压失效问题的应对与整改",
       "url": "https://www.esmchina.com/news/14955.html",
@@ -157,27 +178,6 @@
       "url": "https://www.esmchina.com/news/14931.html",
       "published_at": null,
       "summary": "2026年12月10日，IIC Shenzhen 2026“分销与供应链领袖峰会”下午圆桌，主题是《“区域化”与“垂直专精”：结构性机会在哪里？》。",
-      "author": null
-    },
-    {
-      "title": "法拉第未来退出造车：12年投入近40亿美元，仅交付约20辆车",
-      "url": "https://www.esmchina.com/news/14930.html",
-      "published_at": null,
-      "summary": "法拉第未来自2014年开启造车计划，至今已有12年。据公开记录，其累计交付整车约20辆，其中FF91累计交付17辆。",
-      "author": null
-    },
-    {
-      "title": "刘明院士获2026年度伊贝尔斯奖，中国半导体实现重大突破",
-      "url": "https://www.esmchina.com/news/14929.html",
-      "published_at": null,
-      "summary": "复旦大学集成电路与微纳电子创新学院院长刘明院士日前获得由国际电气与电子工程师协会（IEEE）电子器件学会（Electron Devices Society）颁发的2026年度伊贝尔斯奖（J.J. Ebers Award），由此成为该奖项历史上第二位女性得主，也是首位获此殊荣的中国大陆学者。",
-      "author": null
-    },
-    {
-      "title": "算力撞墙之后，稀疏计算能走多远？墨芯郭威俊谈国产芯片的架构突围",
-      "url": "https://www.esmchina.com/news/14928.html",
-      "published_at": null,
-      "summary": "2026年12月9日，在IIC SZ全球CEO领袖峰会上，墨芯人工智能副总裁郭威俊给出的答案是稀疏计算。在他看来，稀疏不只是模型压缩技巧，而是国产AI芯片绕开制程约束、重新定义算力能效的架构路径。",
       "author": null
     }
   ],
