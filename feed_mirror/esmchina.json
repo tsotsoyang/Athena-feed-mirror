@@ -2,9 +2,23 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-18T06:17:06.742091+00:00",
-  "next_refresh_at": "2026-12-18T06:47:06.742091+00:00",
+  "fetched_at": "2026-12-18T13:11:47.861608+00:00",
+  "next_refresh_at": "2026-12-18T13:41:47.861608+00:00",
   "entries": [
+    {
+      "title": "美国新规让芯片到中国变砖头？外交部最新回应",
+      "url": "https://www.esmchina.com/news/14961.html",
+      "published_at": null,
+      "summary": "美国商务部正在起草一项新规，要求芯片制造商在受限芯片的软件中内建类似全球定位系统（GPS）的机制。一旦检测到芯片进入中国，该机制将触发故障，使芯片停止运转。",
+      "author": null
+    },
+    {
+      "title": "俄罗斯，交付首台量产型光刻机",
+      "url": "https://www.esmchina.com/news/14960.html",
+      "published_at": null,
+      "summary": "近日，俄罗斯官方确认首批国产光刻系统开始交付。首批机型为Progress STP-350，是一台350纳米分辨率的i线投影步进光刻机，由泽列诺格勒纳米技术中心与白俄罗斯Planar联合研制，主要面向功率、模拟及控制类成熟制程器件。",
+      "author": null
+    },
     {
       "title": "晶存科技今日登陆港交所：半年营收120亿元，独立嵌入式存储厂商的周期样本",
       "url": "https://www.esmchina.com/news/14959.html",
@@ -164,20 +178,6 @@
       "url": "https://www.esmchina.com/news/14934.html",
       "published_at": null,
       "summary": "2021年，恒大汽车财务危机开始爆发。",
-      "author": null
-    },
-    {
-      "title": "预计2027至2028年硅片需求较旺盛，AI需求外溢至功率器件",
-      "url": "https://www.esmchina.com/news/14933.html",
-      "published_at": null,
-      "summary": "预计2027至2028年硅片需求较旺盛",
-      "author": null
-    },
-    {
-      "title": "“区域化”与“垂直专精”之下，分销行业的结构性机会在哪里？",
-      "url": "https://www.esmchina.com/news/14931.html",
-      "published_at": null,
-      "summary": "2026年12月10日，IIC Shenzhen 2026“分销与供应链领袖峰会”下午圆桌，主题是《“区域化”与“垂直专精”：结构性机会在哪里？》。",
       "author": null
     }
   ],

@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-18T06:16:50.533770+00:00",
-  "next_refresh_at": "2026-12-18T06:46:50.533770+00:00",
+  "fetched_at": "2026-12-18T13:11:30.948254+00:00",
+  "next_refresh_at": "2026-12-18T13:41:30.948254+00:00",
   "entries": [
     {
       "title": "Global post-election report",
