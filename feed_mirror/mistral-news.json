@@ -2,8 +2,8 @@
   "source": "mistral-news",
   "name": "Mistral AI News",
   "feed_url": "https://mistral.ai/rss.xml",
-  "fetched_at": "2026-12-17T21:26:13.984341+00:00",
-  "next_refresh_at": "2026-12-17T21:56:13.984341+00:00",
+  "fetched_at": "2026-12-18T00:53:58.480542+00:00",
+  "next_refresh_at": "2026-12-18T01:23:58.480542+00:00",
   "entries": [
     {
       "title": "Mistral 5. Nano and Flash",
