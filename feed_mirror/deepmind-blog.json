@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-18T13:11:36.676829+00:00",
-  "next_refresh_at": "2026-12-18T13:41:36.676829+00:00",
+  "fetched_at": "2026-12-18T18:16:17.839904+00:00",
+  "next_refresh_at": "2026-12-18T18:46:17.839904+00:00",
   "entries": [
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -64,6 +64,13 @@
     {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "summary": "",
+      "author": null
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
       "published_at": "2026-12-08T14:20:38+00:00",
       "summary": "",
       "author": null
@@ -171,13 +178,6 @@
       "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
       "published_at": "2026-11-03T17:01:49+00:00",
       "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "author": null
-    },
-    {
-      "title": "Speeding up planning decisions with AI",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-      "published_at": "2026-10-30T14:18:30+00:00",
-      "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
       "author": null
     }
   ],
