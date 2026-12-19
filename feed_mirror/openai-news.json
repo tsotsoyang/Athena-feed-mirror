@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-19T20:55:43.330321+00:00",
-  "next_refresh_at": "2026-12-19T21:25:43.330321+00:00",
+  "fetched_at": "2026-12-19T23:44:42.716431+00:00",
+  "next_refresh_at": "2026-12-20T00:14:42.716431+00:00",
   "entries": [
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
