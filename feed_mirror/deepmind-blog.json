@@ -2,8 +2,8 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-20T09:56:42.211134+00:00",
-  "next_refresh_at": "2026-12-20T10:26:42.211134+00:00",
+  "fetched_at": "2026-12-20T15:35:48.387338+00:00",
+  "next_refresh_at": "2026-12-20T16:05:48.387338+00:00",
   "entries": [
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
