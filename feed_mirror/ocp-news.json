@@ -2,8 +2,8 @@
   "source": "ocp-news",
   "name": "Open Compute Project news",
   "feed_url": "https://www.opencompute.org/news/feed/",
-  "fetched_at": "2026-12-21T09:30:16.724412+00:00",
-  "next_refresh_at": "2026-12-21T10:00:16.724412+00:00",
+  "fetched_at": "2026-12-21T19:40:52.580460+00:00",
+  "next_refresh_at": "2026-12-21T20:10:52.580460+00:00",
   "entries": [
     {
       "title": "Designing the 1 MW AI Rack: Inside OCP Tech Day at Digital Infrastructure World 2027",
