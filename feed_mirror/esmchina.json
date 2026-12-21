@@ -2,9 +2,16 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-20T23:06:36.176669+00:00",
-  "next_refresh_at": "2026-12-20T23:36:36.176669+00:00",
+  "fetched_at": "2026-12-21T02:28:10.823287+00:00",
+  "next_refresh_at": "2026-12-21T02:58:10.823287+00:00",
   "entries": [
+    {
+      "title": "美参议院全票通过最严芯片管制法案",
+      "url": "https://www.esmchina.com/news/14966.html",
+      "published_at": null,
+      "summary": "当地时间12月20日凌晨，美国参议院以一致同意方式通过了一项名为《出口管制现代化法案》的一揽子立法，旨在全面升级对先进人工智能芯片及半导体制造设备的出口管制",
+      "author": null
+    },
     {
       "title": "美国新规让芯片到中国变砖头？外交部最新回应",
       "url": "https://www.esmchina.com/news/14961.html",
@@ -171,13 +178,6 @@
       "url": "https://www.esmchina.com/news/14935.html",
       "published_at": null,
       "summary": "2026年行业挑战更趋复杂，“局部极度短缺”与“局部库存过剩”在同一供应链上交织上演，地缘政治演进与全球制造版图重构正迫使分销网络深度重组。在此背景下，供应链竞争逻辑已经从单纯比拼降本增效与现货周转，全面转向韧性、敏捷与可持续进化。",
-      "author": null
-    },
-    {
-      "title": "九年造车终退场：恒大汽车正式摘牌，负债327亿仅剩7名员工",
-      "url": "https://www.esmchina.com/news/14934.html",
-      "published_at": null,
-      "summary": "2021年，恒大汽车财务危机开始爆发。",
       "author": null
     }
   ],

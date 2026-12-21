@@ -2,14 +2,21 @@
   "source": "skhynix-newsroom",
   "name": "SK hynix Newsroom",
   "feed_url": "https://news.skhynix.com/feed/",
-  "fetched_at": "2026-12-20T23:06:19.391582+00:00",
-  "next_refresh_at": "2026-12-20T23:36:19.391582+00:00",
+  "fetched_at": "2026-12-21T02:27:51.914408+00:00",
+  "next_refresh_at": "2026-12-21T02:57:51.914408+00:00",
   "entries": [
     {
       "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
       "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
       "published_at": "2026-12-17T05:00:12+00:00",
       "summary": "▪ SK hynix-led global industry-academia research presented at IEDM 2026, a premier semiconductor conference ▪ Integrated STCO platform connects device-level physical characteristics with 16-Hi HBM stack and LLM serving system ▪ AOS 3D DRAM for premium services and AOS 3D",
+      "author": "SK hynix"
+    },
+    {
+      "title": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "url": "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/",
+      "published_at": "2026-12-17T01:23:28+00:00",
+      "summary": "",
       "author": "SK hynix"
     },
     {
@@ -62,17 +69,10 @@
       "author": "SK hynix"
     },
     {
-      "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
-      "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
-      "published_at": "2026-12-12T23:30:00+00:00",
-      "summary": "▪ Recognized for product competitiveness, vision, leadership, and market performance ▪ Expands HBM technology leadership across AI memory portfolio and achieves record-high earnings ▪ Prepares for future growth through next-generation memory R&#38;D, global partnerships, and domestic and overseas fab expansion",
-      "author": "SK hynix"
-    },
-    {
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-      "url": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
-      "published_at": "2026-12-10T01:11:54+00:00",
-      "summary": "▲ 321-layer QLC NAND, used to store model files, training data, and operational records",
+      "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+      "url": "https://news.skhynix.com/en/sk-hynix-presents-vision-for-integrated-ai-memory-platform-in-iedm-2026-plenary-keynote/",
+      "published_at": "2026-12-15T01:22:03+00:00",
+      "summary": "",
       "author": "SK hynix"
     }
   ],
