@@ -2,9 +2,37 @@
   "source": "esmchina",
   "name": "ESM China",
   "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-21T02:28:10.823287+00:00",
-  "next_refresh_at": "2026-12-21T02:58:10.823287+00:00",
+  "fetched_at": "2026-12-21T09:30:33.471164+00:00",
+  "next_refresh_at": "2026-12-21T10:00:33.471164+00:00",
   "entries": [
+    {
+      "title": "WiFi与蓝牙在无线低音炮链路中的选型对比",
+      "url": "https://www.esmchina.com/news/14969.html",
+      "published_at": null,
+      "summary": "本文以无线低音炮对链路的特殊需求为出发点，从频段、时延与带宽三个维度，对 WiFi 与蓝牙（Bluetooth，BT）进行系统对比，并给出面向工程应用的选型建议。",
+      "author": null
+    },
+    {
+      "title": "美BIS将47家实体列入出口管制清单",
+      "url": "https://www.esmchina.com/news/14968.html",
+      "published_at": null,
+      "summary": "美国商务部工业与安全局（BIS）日前公布最终规则，将47个实体新增至出口管制“实体清单”。此次调整不仅覆盖中国香港、中国台湾地区，更将触角延伸至东南亚多国云服务商。",
+      "author": null
+    },
+    {
+      "title": "2026的消费电子：总量在退潮，形态在换血",
+      "url": "https://www.esmchina.com/news/14963.html",
+      "published_at": null,
+      "summary": "手机和PC今年都在跌；但涨的也有，如眼镜、戒指、机器人、Mini LED。只不过…",
+      "author": null
+    },
+    {
+      "title": "传台积电拟开辟存储代工新模式，3D DRAM与SoIC技术布局受关注",
+      "url": "https://www.esmchina.com/news/14967.html",
+      "published_at": null,
+      "summary": "传台积电拟开辟存储代工新模式",
+      "author": null
+    },
     {
       "title": "美参议院全票通过最严芯片管制法案",
       "url": "https://www.esmchina.com/news/14966.html",
@@ -150,34 +178,6 @@
       "url": "https://www.esmchina.com/news/14939.html",
       "published_at": null,
       "summary": "充电宝乘机门槛拟升级，有3C认证或仍不够",
-      "author": null
-    },
-    {
-      "title": "十万卡超集群！国产AI算力，今天跨过了这道坎",
-      "url": "https://www.esmchina.com/news/14938.html",
-      "published_at": null,
-      "summary": "在光合组织2026人工智能创新大会（HAIC 2026）上，海光信息、中科曙光集中发布芯片、互连、超节点、超集群一系列国产算力硬件与软件成果，完成从核心计算芯片到大规模集群系统的完整产品矩阵更新。",
-      "author": null
-    },
-    {
-      "title": "亚马逊获364天、Meta获90天：英伟达放宽账期，绑定超大规模云厂商",
-      "url": "https://www.esmchina.com/news/14937.html",
-      "published_at": null,
-      "summary": "从今年1月底至10月底，英伟达应收账款规模翻逾一倍，销售未收款天数（DSO，即应收账款周转天数）从51天上升至64天。",
-      "author": null
-    },
-    {
-      "title": "功率与感知协同，半导体技术驱动人形机器人产业化落地",
-      "url": "https://www.esmchina.com/news/14936.html",
-      "published_at": null,
-      "summary": "“英飞凌并不试图去定义人形机器人产品形态，核心目标是赋能整机厂商，加速产业化进程。”英飞凌科技消费、计算与通讯业务大中华区市场总监曾伟权表示，除运动控制之外，灵巧操作、网络安全、功耗管控、环境感知等能力需要同步补齐，才能推动人形机器人产品走向成熟。",
-      "author": null
-    },
-    {
-      "title": "AI、分化与出海：电子元器件分销的换轨之年",
-      "url": "https://www.esmchina.com/news/14935.html",
-      "published_at": null,
-      "summary": "2026年行业挑战更趋复杂，“局部极度短缺”与“局部库存过剩”在同一供应链上交织上演，地缘政治演进与全球制造版图重构正迫使分销网络深度重组。在此背景下，供应链竞争逻辑已经从单纯比拼降本增效与现货周转，全面转向韧性、敏捷与可持续进化。",
       "author": null
     }
   ],
