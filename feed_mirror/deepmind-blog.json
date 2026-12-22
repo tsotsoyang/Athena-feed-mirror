@@ -2,9 +2,16 @@
   "source": "deepmind-blog",
   "name": "Google DeepMind Blog",
   "feed_url": "https://deepmind.google/blog/rss.xml",
-  "fetched_at": "2026-12-22T08:42:48.034413+00:00",
-  "next_refresh_at": "2026-12-22T09:12:48.034413+00:00",
+  "fetched_at": "2026-12-22T16:30:12.754050+00:00",
+  "next_refresh_at": "2026-12-22T17:00:12.754050+00:00",
   "entries": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "author": null
+    },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -171,13 +178,6 @@
       "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
       "published_at": "2026-11-05T17:05:16+00:00",
       "summary": "",
-      "author": null
-    },
-    {
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "published_at": "2026-11-03T17:01:49+00:00",
-      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
       "author": null
     }
   ],

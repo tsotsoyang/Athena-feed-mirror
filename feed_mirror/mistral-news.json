@@ -2,9 +2,16 @@
   "source": "mistral-news",
   "name": "Mistral AI News",
   "feed_url": "https://mistral.ai/rss.xml",
-  "fetched_at": "2026-12-22T08:42:44.456504+00:00",
-  "next_refresh_at": "2026-12-22T09:12:44.456504+00:00",
+  "fetched_at": "2026-12-22T16:30:07.504606+00:00",
+  "next_refresh_at": "2026-12-22T17:00:07.504606+00:00",
   "entries": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published_at": "2026-12-22T12:00:42+00:00",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "author": null
+    },
     {
       "title": "Mistral 5. Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
@@ -171,13 +178,6 @@
       "url": "https://mistral.ai/news/robostral-navigate/",
       "published_at": "2026-07-08T12:00:59+00:00",
       "summary": "Introducing Robostral Navigate: 8B model achieving 76.6% on R2R-CE with just a single RGB camera. No depth sensors, LiDAR, or multiple cameras needed.",
-      "author": null
-    },
-    {
-      "title": "Leanstral 1.5: Proof Abundance for All",
-      "url": "https://mistral.ai/news/leanstral-1-5/",
-      "published_at": "2026-07-02T13:55:54+00:00",
-      "summary": "",
       "author": null
     }
   ],
