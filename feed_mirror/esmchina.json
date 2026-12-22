@@ -1,185 +1,26 @@
 {
   "source": "esmchina",
   "name": "ESM China",
-  "feed_url": "https://www.esmchina.com/rss",
-  "fetched_at": "2026-12-22T01:58:29.035599+00:00",
-  "next_refresh_at": "2026-12-22T02:28:29.035599+00:00",
-  "entries": [
+  "feed_url": "https://www.esmchina.com/",
+  "fetched_at": "2026-12-22T08:44:09.026854+00:00",
+  "next_refresh_at": "2026-12-22T09:14:09.026854+00:00",
+  "entries": [],
+  "errors": [
     {
-      "title": "6×12英寸大掩膜：High-NA的产能解药，2031年上桌",
-      "url": "https://www.esmchina.com/news/14962.html",
-      "published_at": null,
-      "summary": "光刻机把电路图案透过掩膜印到晶圆上。High-NA把曝光场砍半，这块6英寸玻璃成了产能上限，那怎么办？",
-      "author": null
+      "stage": "autodiscovery",
+      "message": "no alternate links found"
     },
     {
-      "title": "90%达标率！OpenAI从零“手搓”64位CPU",
-      "url": "https://www.esmchina.com/news/14970.html",
-      "published_at": null,
-      "summary": "OpenAI利用GPT-Ada从零设计了一颗64位RISC-V乱序执行CPU核。这意味着，AI在芯片设计领域的角色，正在从辅助工具向更具自主性的设计参与者转变。",
-      "author": null
+      "stage": "autodiscovery",
+      "message": "no alternate links found"
     },
     {
-      "title": "WiFi与蓝牙在无线低音炮链路中的选型对比",
-      "url": "https://www.esmchina.com/news/14969.html",
-      "published_at": null,
-      "summary": "本文以无线低音炮对链路的特殊需求为出发点，从频段、时延与带宽三个维度，对 WiFi 与蓝牙（Bluetooth，BT）进行系统对比，并给出面向工程应用的选型建议。",
-      "author": null
+      "stage": "autodiscovery",
+      "message": "no alternate links found"
     },
     {
-      "title": "美BIS将47家实体列入出口管制清单",
-      "url": "https://www.esmchina.com/news/14968.html",
-      "published_at": null,
-      "summary": "美国商务部工业与安全局（BIS）日前公布最终规则，将47个实体新增至出口管制“实体清单”。此次调整不仅覆盖中国香港、中国台湾地区，更将触角延伸至东南亚多国云服务商。",
-      "author": null
-    },
-    {
-      "title": "2026的消费电子：总量在退潮，形态在换血",
-      "url": "https://www.esmchina.com/news/14963.html",
-      "published_at": null,
-      "summary": "手机和PC今年都在跌；但涨的也有，如眼镜、戒指、机器人、Mini LED。只不过…",
-      "author": null
-    },
-    {
-      "title": "传台积电拟开辟存储代工新模式，3D DRAM与SoIC技术布局受关注",
-      "url": "https://www.esmchina.com/news/14967.html",
-      "published_at": null,
-      "summary": "传台积电拟开辟存储代工新模式",
-      "author": null
-    },
-    {
-      "title": "美参议院全票通过最严芯片管制法案",
-      "url": "https://www.esmchina.com/news/14966.html",
-      "published_at": null,
-      "summary": "当地时间12月20日凌晨，美国参议院以一致同意方式通过了一项名为《出口管制现代化法案》的一揽子立法，旨在全面升级对先进人工智能芯片及半导体制造设备的出口管制",
-      "author": null
-    },
-    {
-      "title": "美国新规让芯片到中国变砖头？外交部最新回应",
-      "url": "https://www.esmchina.com/news/14961.html",
-      "published_at": null,
-      "summary": "美国商务部正在起草一项新规，要求芯片制造商在受限芯片的软件中内建类似全球定位系统（GPS）的机制。一旦检测到芯片进入中国，该机制将触发故障，使芯片停止运转。",
-      "author": null
-    },
-    {
-      "title": "俄罗斯，交付首台量产型光刻机",
-      "url": "https://www.esmchina.com/news/14960.html",
-      "published_at": null,
-      "summary": "近日，俄罗斯官方确认首批国产光刻系统开始交付。首批机型为Progress STP-350，是一台350纳米分辨率的i线投影步进光刻机，由泽列诺格勒纳米技术中心与白俄罗斯Planar联合研制，主要面向功率、模拟及控制类成熟制程器件。",
-      "author": null
-    },
-    {
-      "title": "晶存科技今日登陆港交所：半年营收120亿元，独立嵌入式存储厂商的周期样本",
-      "url": "https://www.esmchina.com/news/14959.html",
-      "published_at": null,
-      "summary": "又一家深圳存储企业今日上市",
-      "author": null
-    },
-    {
-      "title": "传阿里字节腾讯重谈存储长约，韩系采购量或下调",
-      "url": "https://www.esmchina.com/news/14958.html",
-      "published_at": null,
-      "summary": "DRAM现货跌了三成，长约还锁得住吗？",
-      "author": null
-    },
-    {
-      "title": "造存储能有多赚钱？美光日均净赚约5.2亿美元，同日抛出250亿美元建厂计划",
-      "url": "https://www.esmchina.com/news/14957.html",
-      "published_at": null,
-      "summary": "2027财年八成产能已被提前锁定。",
-      "author": null
-    },
-    {
-      "title": "功放过流与过压失效问题的应对与整改",
-      "url": "https://www.esmchina.com/news/14955.html",
-      "published_at": null,
-      "summary": "在音频功放与可靠性工程领域，梦想声科是深圳市梦想电子股份有限公司旗下专注于音频模组与整体解决方案的成员企业。",
-      "author": null
-    },
-    {
-      "title": "85亿美元大单落地：苹果牵手美光，LPDDR5X首次在美国本土量产",
-      "url": "https://www.esmchina.com/news/14954.html",
-      "published_at": null,
-      "summary": "这标志着美国本土首次量产LPDDR5X内存，也是美国制造的最先进低功耗动态随机存取存储器（DRAM）。",
-      "author": null
-    },
-    {
-      "title": "长鑫存储，入股中兴通讯",
-      "url": "https://www.esmchina.com/news/14953.html",
-      "published_at": null,
-      "summary": "中兴通讯在港交所披露H股增发认购协议，长鑫存储旗下香港平台将作为战略投资者参与认购，成为国内存储与算力基础设施链条上一次标志性的资本牵手。",
-      "author": null
-    },
-    {
-      "title": "直播 | 工程测试实战解析：从基础测量到复杂测试",
-      "url": "https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/webinars/Tektronix_20270112.html&event=840&type=3&host=https://www.eet-china.com&source=popup",
-      "published_at": null,
-      "summary": "看直播，赢车载吸尘器、罗技键盘等好礼！测量方法、关键指标、工具选型与附件搭配，一次讲透。",
-      "author": null
-    },
-    {
-      "title": "抽开发板 | 瑞萨智慧健康系列线上直播",
-      "url": "https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/ee-live/entry/Renesas_20270106.html&event=845_846_847_848&type=7&host=https://www.eet-china.com&source=popu",
-      "published_at": null,
-      "summary": "报名即领百兆RA无线/边缘AI/端侧AI全栈资料包，含100+AI案例！四场直播，拆解家用监测、电机控制、端侧AI、智能交互开发难点",
-      "author": null
-    },
-    {
-      "title": "日本超4000万条手机定位信息泄露，涉及首相官邸、自卫队等设施",
-      "url": "https://www.esmchina.com/news/14950.html",
-      "published_at": null,
-      "summary": "国际电子商情讯，国家安全部12月16日发文表示：日经亚洲（Nikkei Asia）近期披露的一项调查显示，日本大量手机定位数据正在海外数据市场流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。",
-      "author": null
-    },
-    {
-      "title": "850亿日元买下一座停产面板厂：瑞萨计划把夏普龟山二厂改造成功率半导体基地",
-      "url": "https://www.esmchina.com/news/14949.html",
-      "published_at": null,
-      "summary": "移交完成后，瑞萨将对洁净室进行改造、导入半导体制造设备并完成相关质量认证，随后启动功率半导体量产。",
-      "author": null
-    },
-    {
-      "title": "合规AI芯片也断供？英伟达暂停多款产品对华交付",
-      "url": "https://www.esmchina.com/news/14947.html",
-      "published_at": null,
-      "summary": "这一举动被认为与近期针对公司CEO黄仁勋的多项调查有关。",
-      "author": null
-    },
-    {
-      "title": "【现场抽奖】 PCB 材料介电常数测量实战解析",
-      "url": "https://www.eet-china.com/ee-live/entry/Keysight_20270107.html?source=pop",
-      "published_at": null,
-      "summary": "现场参会将有机会获得是德科技公司提供的抽奖礼品：欧姆龙血压计TF18、HD3组装玩具、七素炫彩指甲刀套装、K,S几何计数无绳跳绳、芒米定制雨伞Z3031、IPAD平板包、10周年冰箱贴、又见物美福字多用收纳包、定制积木、睿量磁吸无线充电器，数量众多。",
-      "author": null
-    },
-    {
-      "title": "三份立案告知书同日送达：协鑫系朱共山与两家A股公司被证监会立案",
-      "url": "https://www.esmchina.com/news/14945.html",
-      "published_at": null,
-      "summary": "两家公司措辞不同：一家称与己无关，一家称尚无结论。",
-      "author": null
-    },
-    {
-      "title": "特朗普：美方愿意扩大对华芯片出口",
-      "url": "https://www.esmchina.com/news/14944.html",
-      "published_at": null,
-      "summary": "当地时间12月15日晚，中国国家主席习近平在迈阿密应邀出席美国总统特朗普举行的晚宴。特朗普表示，“美国愿向中国出口更多芯片”，双方同意在芯片领域开展合作，实现互利共赢。",
-      "author": null
-    },
-    {
-      "title": "锁住2nm入口，美国BSPDN出口管制今日生效",
-      "url": "https://www.esmchina.com/news/14943.html",
-      "published_at": null,
-      "summary": "12月15日，美国商务部工业与安全局（BIS）的一项临时最终规则正式生效，将背面供电网络（BSPDN）相关的设计软件与制造技术纳入全球出口管制清单。",
-      "author": null
-    },
-    {
-      "title": "触压融合感知解决方案",
-      "url": "https://www.esmchina.com/news/14941.html",
-      "published_at": null,
-      "summary": "在同一操作区域，让手指接触、滑动选择与主动按压各有明确响应。矽海触压模组融合触摸和受力信息，为消费电子、智能穿戴与软质交互产品提供可适配的感知方案。",
-      "author": null
+      "stage": "fetch",
+      "message": "all candidate URLs returned 0 entries"
     }
-  ],
-  "errors": []
+  ]
 }
