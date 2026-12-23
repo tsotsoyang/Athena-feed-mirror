@@ -2,8 +2,8 @@
   "source": "openai-news",
   "name": "OpenAI News",
   "feed_url": "https://openai.com/news/rss.xml",
-  "fetched_at": "2026-12-22T21:38:40.516554+00:00",
-  "next_refresh_at": "2026-12-22T22:08:40.516554+00:00",
+  "fetched_at": "2026-12-23T01:58:01.467164+00:00",
+  "next_refresh_at": "2026-12-23T02:28:01.467164+00:00",
   "entries": [
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
